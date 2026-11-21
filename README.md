@@ -3,6 +3,7 @@
 Exercices des tutorials 1 à 6 à refaire en ligne, avec enregistrement de la progression.
 
 - **120 phrases de grammaire** (temps, passif, modaux, conditionnels, inversion, relatifs, discours indirect…)
+- **46 phrases pour reconnaître les temps** : identifier le temps du verbe en gras (28 phrases) et repérer le passif et son temps (18 phrases)
 - **110 phrases de vocabulaire** (associations, phrases à compléter, formation des mots)
 - **10 questions sur les articles** (tutorials 1 et 2), avec un corrigé rédigé
 - **11 fiches de rappel de grammaire** (G1 à G11), accessibles depuis chaque exercice

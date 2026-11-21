@@ -1,5 +1,1052 @@
-window.TUTORIALS={"1": "English devolution", "2": "Martha's rule", "3": "Student protests", "4": "PISA results", "5": "The weekend at 100", "6": "Bus fares and smartphones"};
+window.TUTORIALS={"0": "Tous les tutorials", "1": "English devolution", "2": "Martha's rule", "3": "Student protests", "4": "PISA results", "5": "The weekend at 100", "6": "Bus fares and smartphones"};
 window.EXERCISES=[
+ {
+  "id": "t0-1-tenses",
+  "tut": 0,
+  "title": "Reconnaître les temps",
+  "kind": "grammar",
+  "instr": "Quel est le temps du verbe en gras ? Phrases tirées des articles et des exercices des 6 tutorials.",
+  "fiche": [
+   "G1",
+   "G2"
+  ],
+  "items": [
+   {
+    "q": "Some councils **have run up** huge debts in the last decade.",
+    "a": [
+     "Present perfect (have + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "have + participe passé ; in the last decade",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-1"
+   },
+   {
+    "q": "Mills and Laity **spent** years campaigning for the introduction of Martha's rule.",
+    "a": [
+     "Prétérit (past simple)"
+    ],
+    "t": "mcq",
+    "note": "action terminée dans le passé",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-2"
+   },
+   {
+    "q": "Many school students protesting **have accused** the state of disengaging from secondary education.",
+    "a": [
+     "Present perfect (have + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "have + participe passé : lien avec le présent",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-3"
+   },
+   {
+    "q": "Sophia **was standing** on the frontline of the barricade when the police arrived.",
+    "a": [
+     "Prétérit continu (was / were + -ing)"
+    ],
+    "t": "mcq",
+    "note": "was + -ing : action en cours à un moment du passé",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-4"
+   },
+   {
+    "q": "The French government **is struggling** to deal with its worst crisis in months.",
+    "a": [
+     "Présent continu (be + -ing)"
+    ],
+    "t": "mcq",
+    "note": "is + -ing : en ce moment",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-5"
+   },
+   {
+    "q": "Local authorities **provide** many essential public services on a daily basis.",
+    "a": [
+     "Présent simple"
+    ],
+    "t": "mcq",
+    "note": "habitude : on a daily basis",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-6"
+   },
+   {
+    "q": "By the time the minister addressed the issue, students **had been protesting** for several days.",
+    "a": [
+     "Past perfect continu (had been + -ing)"
+    ],
+    "t": "mcq",
+    "note": "had been + -ing : durée avant un moment passé",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-7"
+   },
+   {
+    "q": "Before the latest reform was announced, several councils **had already warned** that further restructuring could increase costs.",
+    "a": [
+     "Past perfect (had + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "had + participe passé : avant une autre action passée",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-8"
+   },
+   {
+    "q": "By March 2028, NHS England **will have completed** the rollout.",
+    "a": [
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "will have + participe passé ; by + date",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G2",
+    "layout": "wrap",
+    "id": "t0-1-tenses-9"
+   },
+   {
+    "q": "Some councils **have been facing** serious financial difficulties for several years.",
+    "a": [
+     "Present perfect continu (have been + -ing)"
+    ],
+    "t": "mcq",
+    "note": "have been + -ing ; for several years",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-10"
+   },
+   {
+    "q": "In 1926, Henry Ford **introduced** a five-day working week in his factories.",
+    "a": [
+     "Prétérit (past simple)"
+    ],
+    "t": "mcq",
+    "note": "date précise du passé",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-11"
+   },
+   {
+    "q": "Friday **is rapidly turning** into the modern Saint Monday.",
+    "a": [
+     "Présent continu (be + -ing)"
+    ],
+    "t": "mcq",
+    "note": "is + -ing : évolution en cours",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-12"
+   },
+   {
+    "q": "Since 2024, Spain **has been promoting** cooperation programmes to strengthen reading comprehension.",
+    "a": [
+     "Present perfect continu (have been + -ing)"
+    ],
+    "t": "mcq",
+    "note": "has been + -ing ; since 2024",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-13"
+   },
+   {
+    "q": "When our younger child starts secondary school, it **will cost** us nearly £1,100 a year more.",
+    "a": [
+     "Futur (will + base verbale)"
+    ],
+    "t": "mcq",
+    "note": "will + base verbale",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G2",
+    "layout": "wrap",
+    "id": "t0-1-tenses-14"
+   },
+   {
+    "q": "Student performance **has declined** steadily over the past decade.",
+    "a": [
+     "Present perfect (have + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "has + participe passé ; over the past decade",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-15"
+   },
+   {
+    "q": "Spanish students **logged** their worst ever performance since PISA testing began in 2000.",
+    "a": [
+     "Prétérit (past simple)"
+    ],
+    "t": "mcq",
+    "note": "logged = prétérit (since porte sur began, pas sur logged)",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-16"
+   },
+   {
+    "q": "Protesters argued that they **had been waiting** for meaningful reform for years.",
+    "a": [
+     "Past perfect continu (had been + -ing)"
+    ],
+    "t": "mcq",
+    "note": "had been + -ing",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-17"
+   },
+   {
+    "q": "Critics argue that operators **are undermining** government guidance to keep mobile phones out of schools.",
+    "a": [
+     "Présent continu (be + -ing)"
+    ],
+    "t": "mcq",
+    "note": "are + -ing",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-18"
+   },
+   {
+    "q": "The b_line card **caps** single fares on trentbarton buses at £1.50 for those aged 18 and under.",
+    "a": [
+     "Présent simple"
+    ],
+    "t": "mcq",
+    "note": "vérité générale, -s de la 3e personne",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-19"
+   },
+   {
+    "q": "While she **was blocking** the school entrance, riot police stood guard outside.",
+    "a": [
+     "Prétérit continu (was / were + -ing)"
+    ],
+    "t": "mcq",
+    "note": "while + was + -ing : action en cours interrompue ou parallèle",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-20"
+   },
+   {
+    "q": "By the time the new structure comes into force, several existing bodies **will have disappeared**.",
+    "a": [
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "will have + participe passé ; by the time",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G2",
+    "layout": "wrap",
+    "id": "t0-1-tenses-21"
+   },
+   {
+    "q": "\"We **made** the choice not to give our daughter a smartphone,\" Kightley said.",
+    "a": [
+     "Prétérit (past simple)"
+    ],
+    "t": "mcq",
+    "note": "made = prétérit irrégulier de make",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-22"
+   },
+   {
+    "q": "Many students said they **had become** increasingly frustrated before joining the protests.",
+    "a": [
+     "Past perfect (had + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "had + participe passé",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-23"
+   },
+   {
+    "q": "Over the past century, working conditions **have changed** considerably.",
+    "a": [
+     "Present perfect (have + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "have + participe passé ; over the past century",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-24"
+   },
+   {
+    "q": "Next year, the government **will publish** a new action plan to tackle low literacy rates.",
+    "a": [
+     "Futur (will + base verbale)"
+    ],
+    "t": "mcq",
+    "note": "will + base verbale ; next year",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G2",
+    "layout": "wrap",
+    "id": "t0-1-tenses-25"
+   },
+   {
+    "q": "Local councils **are operating** under severe fiscal constraints.",
+    "a": [
+     "Présent continu (be + -ing)"
+    ],
+    "t": "mcq",
+    "note": "are + -ing : situation actuelle",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-26"
+   },
+   {
+    "q": "At the time, teachers **were complaining** about overcrowded classes every week.",
+    "a": [
+     "Prétérit continu (was / were + -ing)"
+    ],
+    "t": "mcq",
+    "note": "were + -ing",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-27"
+   },
+   {
+    "q": "Most troubling **is** the decline in the very skills that matter most in the AI age.",
+    "a": [
+     "Présent simple"
+    ],
+    "t": "mcq",
+    "note": "is = présent simple de be",
+    "opts": [
+     "Présent simple",
+     "Présent continu (be + -ing)",
+     "Prétérit (past simple)",
+     "Prétérit continu (was / were + -ing)",
+     "Present perfect (have + participe passé)",
+     "Present perfect continu (have been + -ing)",
+     "Past perfect (had + participe passé)",
+     "Past perfect continu (had been + -ing)",
+     "Futur (will + base verbale)",
+     "Futur antérieur (will have + participe passé)"
+    ],
+    "g": "G1",
+    "layout": "wrap",
+    "id": "t0-1-tenses-28"
+   }
+  ]
+ },
+ {
+  "id": "t0-2-passive",
+  "tut": 0,
+  "title": "Reconnaître le passif et son temps",
+  "kind": "grammar",
+  "instr": "Le verbe en gras est-il au passif ? Si oui, à quel temps ?",
+  "fiche": [
+   "G3"
+  ],
+  "items": [
+   {
+    "q": "Martha's rule **is being expanded** to every A&E in England.",
+    "a": [
+     "Présent continu passif (is / are being + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "is being + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-1"
+   },
+   {
+    "q": "Hundreds of young people **have been arrested** as the movement threatens to roll on.",
+    "a": [
+     "Present perfect passif (have / has been + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "have been + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-2"
+   },
+   {
+    "q": "She would probably have survived if she **had been moved** to the intensive care unit.",
+    "a": [
+     "Past perfect passif (had been + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "had been + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-3"
+   },
+   {
+    "q": "A phased rollout **will be completed** by March 2028.",
+    "a": [
+     "Futur passif (will be + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "will be + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-4"
+   },
+   {
+    "q": "In June this year, the initiative **was expanded** to every maternity and neonatal unit.",
+    "a": [
+     "Prétérit passif (was / were + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "was + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-5"
+   },
+   {
+    "q": "The education budget **is being cut** to shreds.",
+    "a": [
+     "Présent continu passif (is / are being + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "is being + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-6"
+   },
+   {
+    "q": "Patients' concerns **must be taken** seriously.",
+    "a": [
+     "Modal + passif (must / can / could… be + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "must be + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-7"
+   },
+   {
+    "q": "Schoolchildren face paying more as cheaper travel passes **are digitised**.",
+    "a": [
+     "Présent passif (am / is / are + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "are + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-8"
+   },
+   {
+    "q": "Hundreds of high schools **were closed** or barricaded on Friday.",
+    "a": [
+     "Prétérit passif (was / were + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "were + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-9"
+   },
+   {
+    "q": "Several schools **had already been blocked** by the time police intervened.",
+    "a": [
+     "Past perfect passif (had been + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "had been + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-10"
+   },
+   {
+    "q": "Several councils **could be merged** under the new proposals.",
+    "a": [
+     "Modal + passif (must / can / could… be + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "could be + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-11"
+   },
+   {
+    "q": "Essential services **are still being designed** around the assumption that every child has one.",
+    "a": [
+     "Présent continu passif (is / are being + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "are being + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-12"
+   },
+   {
+    "q": "The OECD **has published** its latest PISA report.",
+    "a": [
+     "Phrase active (pas de passif)"
+    ],
+    "t": "mcq",
+    "note": "le sujet fait l'action : present perfect actif",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-13"
+   },
+   {
+    "q": "The recommendation of Whitehall officials **was overruled** by Rayner.",
+    "a": [
+     "Prétérit passif (was / were + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "was + participe passé ; by + auteur",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-14"
+   },
+   {
+    "q": "More responsibilities **have been given** to local authorities in recent years.",
+    "a": [
+     "Present perfect passif (have / has been + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "have been + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-15"
+   },
+   {
+    "q": "New measures **will be introduced** in the coming years.",
+    "a": [
+     "Futur passif (will be + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "will be + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-16"
+   },
+   {
+    "q": "The system **is named** after Martha Mills.",
+    "a": [
+     "Présent passif (am / is / are + participe passé)"
+    ],
+    "t": "mcq",
+    "note": "is + participe passé",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-17"
+   },
+   {
+    "q": "Several teachers **stood** by the barricades in support.",
+    "a": [
+     "Phrase active (pas de passif)"
+    ],
+    "t": "mcq",
+    "note": "stood = prétérit actif de stand",
+    "opts": [
+     "Présent passif (am / is / are + participe passé)",
+     "Présent continu passif (is / are being + participe passé)",
+     "Prétérit passif (was / were + participe passé)",
+     "Present perfect passif (have / has been + participe passé)",
+     "Past perfect passif (had been + participe passé)",
+     "Futur passif (will be + participe passé)",
+     "Modal + passif (must / can / could… be + participe passé)",
+     "Phrase active (pas de passif)"
+    ],
+    "g": "G3",
+    "layout": "wrap",
+    "id": "t0-2-passive-18"
+   }
+  ]
+ },
  {
   "id": "t1-g1",
   "tut": 1,
