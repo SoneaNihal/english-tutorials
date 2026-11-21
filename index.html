@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English tutorials - exercices</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--muted:#667085;--line:#e3e6ee;--accent:#2f5bd3;--accent-soft:#e8eefc;--ok:#15803d;--ok-soft:#e7f6ec;--ko:#c2410c;--ko-soft:#fdeee6;--warn:#b42318}
+@media (prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1b2029;--ink:#e6e9ef;--muted:#98a2b3;--line:#2c3340;--accent:#7aa2ff;--accent-soft:#1f2a44;--ok:#4ade80;--ok-soft:#163323;--ko:#fb923c;--ko-soft:#3a2417;--warn:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.bar{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar h1{font-size:17px;margin:0;flex:1;min-width:180px;cursor:pointer}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav button,.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
+nav button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:disabled{opacity:.5;cursor:default}
+main{max-width:860px;margin:0 auto;padding:16px 16px 80px}
+h2{font-size:22px;margin:8px 0 4px}
+h3{font-size:16px;margin:24px 0 8px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.tile:hover{border-color:var(--accent)}
+.tile .t{font-weight:600;font-size:15px}
+.tile .s{font-size:13px;color:var(--muted);margin-top:2px}
+.prog{height:6px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:8px;display:flex}
+.prog i{display:block;height:100%}
+.prog .g{background:var(--ok)} .prog .r{background:var(--ko)}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;flex:1;min-width:130px}
+.stat b{font-size:24px;display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+.card.ok{border-color:var(--ok);background:var(--ok-soft)}
+.card.ko{border-color:var(--ko);background:var(--ko-soft)}
+.num{font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:8px}
+.q{margin:4px 0 10px}
+.blank{display:inline-block;min-width:70px;border-bottom:2px solid var(--accent);margin:0 2px}
+input[type=text],textarea,select{width:100%;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opt{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:8px 10px;text-align:left;font:inherit;cursor:pointer}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--ko);background:var(--ko-soft)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.fb{margin-top:10px;font-size:15px}
+.fb .ans{font-weight:600}
+.chip{display:inline-block;font-size:12px;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:1px 8px;cursor:pointer;background:none;font-family:inherit}
+.badge{font-size:12px;border-radius:999px;padding:1px 8px}
+.badge.ok{background:var(--ok-soft);color:var(--ok)} .badge.ko{background:var(--ko-soft);color:var(--ko)}
+.model{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:8px;font-size:15px}
+.fiche h4{margin:14px 0 4px}
+.fiche p{margin:4px 0}
+.fiche p.r{padding-left:14px;position:relative}.fiche p.r:before{content:"•";position:absolute;left:2px}
+.fiche p.ex{font-style:italic;color:var(--muted);padding-left:28px}
+.fiche p.warn{padding-left:14px} .fiche p.warn b:first-child{color:var(--warn)}
+.fiche b{color:var(--accent)}
+dialog{border:none;border-radius:14px;max-width:680px;width:calc(100% - 32px);padding:0;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card)}
+.db{padding:4px 16px 16px;max-height:70vh;overflow:auto}
+.back{margin-bottom:6px}
+.empty{padding:30px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <h1 onclick="go('home')">English tutorials - M. Sellam</h1>
+  <nav id="nav"></nav>
+</div></header>
+<main id="app"></main>
+<dialog id="dlg"><div class="dh"><b id="dlgT"></b><button class="btn" onclick="dlg.close()">Fermer</button></div><div class="db fiche" id="dlgB"></div></dialog>
+<input type="file" id="importFile" accept="application/json" hidden>
+<script src="data.js"></script>
+<script>
+const KEY="sellam-progress-v1";
+let P={};try{P=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){P={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}}
+const ITEMS={};EXERCISES.forEach(e=>e.items.forEach(x=>{x.ex=e;ITEMS[x.id]=x}));
+const $=s=>document.querySelector(s);const app=$("#app");const dlg=$("#dlg");
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+function norm(s){return String(s).toLowerCase().replace(/[’‘`´]/g,"'").replace(/[“”]/g,'"')
+ .replace(/\bcan't\b/g,"can not").replace(/\bcannot\b/g,"can not").replace(/\bwon't\b/g,"will not").replace(/\bshan't\b/g,"shall not").replace(/n't\b/g," not")
+ .replace(/[.,;:!?"()]/g," ").replace(/-/g," ").replace(/\s+/g," ").trim()}
+function stat(ids){let ok=0,ko=0;ids.forEach(i=>{const p=P[i];if(p){p.ok?ok++:ko++}});return{ok,ko,n:ids.length}}
+function bar(s){return `<div class="prog"><i class="g" style="width:${100*s.ok/s.n}%"></i><i class="r" style="width:${100*s.ko/s.n}%"></i></div>`}
+function record(id,ok,answer){const p=P[id]||{tries:0,okCount:0};p.tries++;if(ok)p.okCount++;p.ok=ok;p.last=Date.now();p.answer=answer;P[id]=p;save()}
+function override(id){const p=P[id];if(p){p.ok=true;p.okCount++;save()}}
+function showFiche(g){const f=FICHES[g];$("#dlgT").textContent=g+". "+f.title;$("#dlgB").innerHTML=f.html;dlg.showModal();$("#dlgB").scrollTop=0}
+const ficheChips=gs=>gs.map(g=>`<button class="chip" onclick="showFiche('${g}')">${g} ${esc(FICHES[g].title)}</button>`).join(" ");
+const KIND={grammar:"Grammaire",vocab:"Vocabulaire",questions:"Questions sur les articles"};
+
+let route={v:"home"};
+function go(v,arg){route={v,arg};render();window.scrollTo(0,0)}
+function renderNav(){const tabs=[["home","Accueil"],["points","Par point"],["errors","Mes erreurs"],["fiches","Fiches"]];
+ $("#nav").innerHTML=tabs.map(([k,l])=>`<button class="${route.v===k?'on':''}" onclick="go('${k}')">${l}</button>`).join("")}
+function render(){renderNav();({home,ex:exView,points,point:pointView,errors,fiches}[route.v]||home)(route.arg)}
+
+function home(){
+ const all=Object.keys(ITEMS);const s=stat(all);
+ const g=stat(EXERCISES.filter(e=>e.kind==="grammar").flatMap(e=>e.items.map(x=>x.id)));
+ let h=`<h2>Mes exercices</h2><p class="muted">Ta progression est enregistrée automatiquement dans ce navigateur.</p>
+ <div class="stats"><div class="stat"><b>${s.ok}/${s.n}</b><span class="muted">réussis au total</span>${bar(s)}</div>
+ <div class="stat"><b>${g.ok}/${g.n}</b><span class="muted">en grammaire</span>${bar(g)}</div>
+ <div class="stat"><b>${s.ko}</b><span class="muted">à refaire</span><div class="row"><button class="btn" onclick="go('errors')" ${s.ko?"":"disabled"}>Refaire mes erreurs</button></div></div></div>`;
+ ["grammar","vocab","questions"].forEach(k=>{h+=`<h3>${KIND[k]}</h3><div class="grid">`;
+  EXERCISES.filter(e=>e.kind===k).forEach(e=>{const st=stat(e.items.map(x=>x.id));
+   h+=`<button class="tile" onclick="go('ex','${e.id}')"><div class="s">Tutorial ${e.tut} - ${esc(TUTORIALS[e.tut])}</div><div class="t">${esc(e.title)}</div><div class="s">${st.ok}/${st.n} réussis${st.ko?` · ${st.ko} à refaire`:""}</div>${bar(st)}</button>`});
+  h+=`</div>`});
+ h+=`<h3>Sauvegarde</h3><div class="card"><p class="muted" style="margin-top:0">La progression reste dans ce navigateur. Pour la transférer sur un autre appareil ou la garder en sécurité, exporte-la puis importe-la ailleurs.</p>
+ <div class="row"><button class="btn" onclick="exportP()">Exporter ma progression</button><button class="btn" onclick="$('#importFile').click()">Importer</button><button class="btn" onclick="resetP()">Tout remettre à zéro</button></div></div>`;
+ app.innerHTML=h}
+
+function exView(id){const e=EXERCISES.find(x=>x.id===id);const st=stat(e.items.map(x=>x.id));
+ app.innerHTML=`<button class="btn back" onclick="go('home')">← Retour</button>
+ <div class="muted">Tutorial ${e.tut} - ${esc(TUTORIALS[e.tut])} · ${KIND[e.kind]}</div><h2>${esc(e.title)}</h2>
+ <p>${esc(e.instr)}</p>${e.fiche.length?`<p>Rappel avant de commencer : ${ficheChips(e.fiche)}</p>`:""}
+ <p class="muted">${st.ok}/${st.n} réussis</p>
+ <div id="list"></div><div class="row"><button class="btn" onclick="resetEx('${e.id}')">Recommencer cet exercice</button></div>`;
+ const L=$("#list");e.items.forEach((x,i)=>L.appendChild(itemCard(x,i+1)))}
+
+function points(){let h=`<h2>Entraînement par point de grammaire</h2><p class="muted">Toutes les phrases des 6 tutorials qui portent sur le même point, mélangées.</p><div class="grid">`;
+ Object.keys(FICHES).forEach(g=>{const ids=Object.values(ITEMS).filter(x=>x.g===g).map(x=>x.id);if(!ids.length)return;const st=stat(ids);
+  h+=`<button class="tile" onclick="go('point','${g}')"><div class="t">${g}. ${esc(FICHES[g].title)}</div><div class="s">${st.ok}/${st.n} réussis${st.ko?` · ${st.ko} à refaire`:""}</div>${bar(st)}</button>`});
+ app.innerHTML=h+`</div>`}
+function pointView(g){const xs=shuffle(Object.values(ITEMS).filter(x=>x.g===g));
+ app.innerHTML=`<button class="btn back" onclick="go('points')">← Retour</button><h2>${g}. ${esc(FICHES[g].title)}</h2>
+ <p><button class="chip" onclick="showFiche('${g}')">Relire la fiche ${g}</button></p><div id="list"></div>`;
+ const L=$("#list");xs.forEach((x,i)=>L.appendChild(itemCard(x,i+1,true)))}
+function errors(){const xs=Object.values(ITEMS).filter(x=>P[x.id]&&!P[x.id].ok);
+ app.innerHTML=`<h2>Mes erreurs</h2><p class="muted">Les phrases ratées à la dernière tentative. Elles disparaissent de cette liste dès que tu les réussis.</p><div id="list"></div>`;
+ const L=$("#list");if(!xs.length){L.innerHTML=`<div class="empty">Rien à refaire pour l'instant.</div>`;return}
+ xs.forEach((x,i)=>L.appendChild(itemCard(x,i+1,true)))}
+function fiches(){let h=`<h2>Fiches de rappel</h2><p class="muted">Clique sur une fiche pour l'ouvrir.</p><div class="grid">`;
+ Object.entries(FICHES).forEach(([g,f])=>h+=`<button class="tile" onclick="showFiche('${g}')"><div class="t">${g}. ${esc(f.title)}</div></button>`);
+ app.innerHTML=h+`</div>`}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+
+function qHtml(q){return esc(q).replace(/___/g,'<span class="blank">&nbsp;</span>')}
+function itemCard(x,n,showSrc){
+ const c=document.createElement("div");c.className="card";const p=P[x.id];
+ const src=showSrc?`Tutorial ${x.ex.tut} - ${esc(x.ex.title)}`:"";
+ const badge=p?(p.ok?`<span class="badge ok">réussi</span>`:`<span class="badge ko">à refaire</span>`):"";
+ let body="";
+ if(x.t==="mcq"){
+  if(x.opts.length>4){body=`<select><option value="">Choisis…</option>${x.opts.map(o=>`<option>${esc(o)}</option>`).join("")}</select>`}
+  else body=`<div class="opts">${x.opts.map(o=>`<button class="opt" data-v="${esc(o)}">${esc(o)}</button>`).join("")}</div>`}
+ else if(x.t==="open")body=`<textarea placeholder="Write your answer in English…"></textarea>`;
+ else if(x.t==="sentence")body=`<textarea style="min-height:70px" placeholder="Réécris la phrase entière…"></textarea>`;
+ else body=`<input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ta réponse…">`;
+ c.innerHTML=`<div class="num"><span>${n}. ${src}</span><span class="bd">${badge}</span></div><div class="q">${qHtml(x.q)}</div>${body}
+ <div class="row"><button class="btn primary chk">${x.t==="open"?"Voir le corrigé":"Vérifier"}</button></div><div class="fb"></div>`;
+ let sel=null;
+ c.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(c.dataset.done)return;c.querySelectorAll(".opt").forEach(o=>o.classList.remove("sel"));b.classList.add("sel");sel=b.dataset.v});
+ const inp=c.querySelector("input,textarea,select");
+ if(inp&&inp.tagName==="INPUT")inp.addEventListener("keydown",ev=>{if(ev.key==="Enter")check()});
+ c.querySelector(".chk").onclick=check;
+ function tip(){const g=x.g?` <button class="chip" onclick="showFiche('${x.g}')">Revoir la fiche ${x.g}</button>`:"";
+  return (x.note?`<div class="muted">${esc(x.note)}</div>`:"")+(g?`<div style="margin-top:6px">${g}</div>`:"")}
+ function check(){
+  if(c.dataset.done)return;const fb=c.querySelector(".fb");
+  if(x.t==="open"){const v=inp.value.trim();
+   fb.innerHTML=`<div class="model">${esc(x.a[0])}</div><div class="row"><span>Ta réponse contenait l'essentiel ?</span><button class="btn yes">Oui, réussie</button><button class="btn no">À retravailler</button></div>`;
+   fb.querySelector(".yes").onclick=()=>{record(x.id,true,v);done(true)};fb.querySelector(".no").onclick=()=>{record(x.id,false,v);done(false)};
+   c.querySelector(".chk").disabled=true;return}
+  let v=x.t==="mcq"?(inp&&inp.tagName==="SELECT"?inp.value:sel):inp.value;
+  if(!v||!v.trim()){fb.innerHTML=`<span class="muted">Réponds d'abord.</span>`;return}
+  const ok=x.a.some(a=>norm(a)===norm(v));record(x.id,ok,v);c.dataset.done=1;
+  c.querySelectorAll(".opt").forEach(o=>{if(x.a.includes(o.dataset.v))o.classList.add("right");else if(o.dataset.v===v)o.classList.add("wrong")});
+  if(inp)inp.disabled=true;c.querySelector(".chk").disabled=true;
+  const others=x.a.length>1?`<div class="muted">Aussi accepté : ${x.a.slice(1).map(esc).join(" / ")}</div>`:"";
+  if(ok)fb.innerHTML=`<div><b>Juste !</b> <span class="ans">${esc(v)}</span></div>${others}${tip()}`;
+  else{fb.innerHTML=`<div>Réponse attendue : <span class="ans">${esc(x.a[0])}</span></div>${others}${tip()}`+
+   (x.t!=="mcq"?`<div class="row"><button class="btn ov">En fait j'avais bon (autre formulation correcte)</button></div>`:"");
+   const ov=fb.querySelector(".ov");if(ov)ov.onclick=()=>{override(x.id);done(true);ov.remove()}}
+  done(ok)}
+ function done(ok){c.classList.remove("ok","ko");c.classList.add(ok?"ok":"ko");c.dataset.done=1;
+  c.querySelector(".bd").innerHTML=ok?`<span class="badge ok">réussi</span>`:`<span class="badge ko">à refaire</span>`;
+  c.querySelectorAll(".fb .yes,.fb .no").forEach(b=>b.disabled=true)}
+ return c}
+
+function resetEx(id){if(!confirmSafe("Effacer ta progression sur cet exercice ?"))return;EXERCISES.find(e=>e.id===id).items.forEach(x=>delete P[x.id]);save();render()}
+function resetP(){if(!confirmSafe("Effacer toute ta progression ?"))return;P={};save();render()}
+function confirmSafe(m){try{return confirm(m)}catch(e){return true}}
+function exportP(){const blob=new Blob([JSON.stringify(P,null,1)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="progression-english-"+new Date().toISOString().slice(0,10)+".json";a.click()}
+$("#importFile").onchange=ev=>{const f=ev.target.files[0];if(!f)return;f.text().then(t=>{try{const d=JSON.parse(t);P=Object.assign(P,d);save();render();alert("Progression importée.")}catch(e){alert("Fichier illisible.")}})};
+render();
+</script>
+</body>
+</html>
