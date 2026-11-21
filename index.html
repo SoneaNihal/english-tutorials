@@ -45,6 +45,28 @@ textarea{min-height:110px;resize:vertical}
 .opts.wrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
 .opts.wrap .opt{font-size:14px;padding:7px 10px}
 .q .verb{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.dec{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.seg{border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--card);display:flex;flex-direction:column;max-width:100%}
+.seg .w{font-weight:600}
+.seg .l{font-size:12px;color:var(--muted)}
+.seg.v{border-color:var(--accent);background:var(--accent-soft)}
+.box{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:10px;background:var(--card)}
+.box h5{margin:0 0 6px;font-size:14px}
+.box p{margin:4px 0;font-size:15px}
+details.box summary{cursor:pointer;font-weight:600;font-size:14px}
+.seqtop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.big{font-size:20px}
+table.vt{width:100%;border-collapse:separate;border-spacing:0 6px}
+table.vt th{text-align:left;font-size:13px;color:var(--muted);font-weight:600;padding:0 6px}
+table.vt td{padding:0 4px;vertical-align:top;width:33%}
+table.vt .given{display:block;padding:8px 10px;border:1px dashed var(--line);border-radius:8px;font-weight:600}
+table.vt input.right{border-color:var(--ok);background:var(--ok-soft)}
+table.vt input.wrong{border-color:var(--ko);background:var(--ko-soft)}
+table.vt .corr{font-size:13px;color:var(--ko);padding:2px 4px}
+table.vt .fr{font-size:12px;color:var(--muted);padding:0 10px 4px}
+.seg-ctl{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg-ctl button{border:none;background:var(--card);color:var(--ink);padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
+.seg-ctl button.on{background:var(--accent);color:#fff}
 .opt.sel{border-color:var(--accent);background:var(--accent-soft)}
 .opt.right{border-color:var(--ok);background:var(--ok-soft)}
 .opt.wrong{border-color:var(--ko);background:var(--ko-soft)}
@@ -99,9 +121,9 @@ const KIND={grammar:"Grammaire",vocab:"Vocabulaire",questions:"Questions sur les
 
 let route={v:"home"};
 function go(v,arg){route={v,arg};render();window.scrollTo(0,0)}
-function renderNav(){const tabs=[["home","Accueil"],["points","Par point"],["errors","Mes erreurs"],["fiches","Fiches"]];
+function renderNav(){const tabs=[["home","Accueil"],["verbs","Verbes irréguliers"],["points","Par point"],["errors","Mes erreurs"],["fiches","Fiches"]];
  $("#nav").innerHTML=tabs.map(([k,l])=>`<button class="${route.v===k?'on':''}" onclick="go('${k}')">${l}</button>`).join("")}
-function render(){renderNav();({home,ex:exView,points,point:pointView,errors,fiches}[route.v]||home)(route.arg)}
+function render(){renderNav();({home,ex:exView,points,point:pointView,errors,fiches,seq:seqView,verbs:verbsView}[route.v]||home)(route.arg)}
 
 function home(){
  const all=Object.keys(ITEMS);const s=stat(all);
@@ -110,7 +132,13 @@ function home(){
  <div class="stats"><div class="stat"><b>${s.ok}/${s.n}</b><span class="muted">réussis au total</span>${bar(s)}</div>
  <div class="stat"><b>${g.ok}/${g.n}</b><span class="muted">en grammaire</span>${bar(g)}</div>
  <div class="stat"><b>${s.ko}</b><span class="muted">à refaire</span><div class="row"><button class="btn" onclick="go('errors')" ${s.ko?"":"disabled"}>Refaire mes erreurs</button></div></div></div>`;
+ h+=`<div class="card"><b>Faire d'affilée, une question à la fois</b><div class="row">
+  <button class="btn primary" onclick="startSeq(idsOf('grammar'),'Toute la grammaire','home')">Toute la grammaire (${g.n})</button>
+  <button class="btn" onclick="startSeq(idsOf('tenses'),'Reconnaître les temps et le passif','home')">Reconnaître les temps (${idsOf('tenses').length})</button>
+  <button class="btn" onclick="startSeq(idsOf('vocab'),'Tout le vocabulaire','home')">Tout le vocabulaire (${idsOf('vocab').length})</button>
+  <button class="btn" onclick="startSeq(idsOf('notdone'),'Questions pas encore faites','home')" ${idsOf('notdone').length?"":"disabled"}>Pas encore faites (${idsOf('notdone').length})</button></div></div>`;
  ["grammar","vocab","questions"].forEach(k=>{h+=`<h3>${KIND[k]}</h3><div class="grid">`;
+  if(k==="grammar"){const vs=stat(VERBS.map(v=>"verb-"+v[0]));h+=`<button class="tile" onclick="go('verbs')"><div class="s">Tableau à compléter</div><div class="t">Verbes irréguliers</div><div class="s">${vs.ok}/${vs.n} maîtrisés${vs.ko?` · ${vs.ko} à revoir`:""}</div>${bar(vs)}</button>`}
   EXERCISES.filter(e=>e.kind===k).forEach(e=>{const st=stat(e.items.map(x=>x.id));
    h+=`<button class="tile" onclick="go('ex','${e.id}')"><div class="s">${tutLabel(e.tut)}</div><div class="t">${esc(e.title)}</div><div class="s">${st.ok}/${st.n} réussis${st.ko?` · ${st.ko} à refaire`:""}</div>${bar(st)}</button>`});
   h+=`</div>`});
@@ -122,7 +150,7 @@ function exView(id){const e=EXERCISES.find(x=>x.id===id);const st=stat(e.items.m
  app.innerHTML=`<button class="btn back" onclick="go('home')">← Retour</button>
  <div class="muted">${tutLabel(e.tut)} · ${KIND[e.kind]}</div><h2>${esc(e.title)}</h2>
  <p>${esc(e.instr)}</p>${e.fiche.length?`<p>Rappel avant de commencer : ${ficheChips(e.fiche)}</p>`:""}
- <p class="muted">${st.ok}/${st.n} réussis</p>
+ <div class="row"><button class="btn primary" onclick="startSeq(EXERCISES.find(x=>x.id==='${e.id}').items.map(x=>x.id),'${esc(e.title).replace(/'/g,"\\'")}',['ex','${e.id}'])">▶ Faire d'affilée (une question à la fois)</button><span class="muted">${st.ok}/${st.n} réussis</span></div>
  <div id="list"></div><div class="row"><button class="btn" onclick="resetEx('${e.id}')">Recommencer cet exercice</button></div>`;
  const L=$("#list");e.items.forEach((x,i)=>L.appendChild(itemCard(x,i+1)))}
 
@@ -132,19 +160,72 @@ function points(){let h=`<h2>Entraînement par point de grammaire</h2><p class="
  app.innerHTML=h+`</div>`}
 function pointView(g){const xs=shuffle(Object.values(ITEMS).filter(x=>x.g===g));
  app.innerHTML=`<button class="btn back" onclick="go('points')">← Retour</button><h2>${g}. ${esc(FICHES[g].title)}</h2>
- <p><button class="chip" onclick="showFiche('${g}')">Relire la fiche ${g}</button></p><div id="list"></div>`;
- const L=$("#list");xs.forEach((x,i)=>L.appendChild(itemCard(x,i+1,true)))}
+ <div class="row"><button class="btn primary" onclick="startSeq(SEQPOOL,'${g}. ${esc(FICHES[g].title).replace(/'/g,"\\'")}',['point','${g}'])">▶ Faire d'affilée</button><button class="chip" onclick="showFiche('${g}')">Relire la fiche ${g}</button></div><div id="list"></div>`;
+ SEQPOOL=xs.map(x=>x.id);const L=$("#list");xs.forEach((x,i)=>L.appendChild(itemCard(x,i+1,true)))}
 function errors(){const xs=Object.values(ITEMS).filter(x=>P[x.id]&&!P[x.id].ok);
  app.innerHTML=`<h2>Mes erreurs</h2><p class="muted">Les phrases ratées à la dernière tentative. Elles disparaissent de cette liste dès que tu les réussis.</p><div id="list"></div>`;
  const L=$("#list");if(!xs.length){L.innerHTML=`<div class="empty">Rien à refaire pour l'instant.</div>`;return}
+ L.insertAdjacentHTML("beforebegin",`<div class="row" style="margin-bottom:8px"><button class="btn primary" onclick="startSeq(SEQPOOL,'Mes erreurs','errors')">▶ Refaire d'affilée</button></div>`);SEQPOOL=xs.map(x=>x.id);
  xs.forEach((x,i)=>L.appendChild(itemCard(x,i+1,true)))}
 function fiches(){let h=`<h2>Fiches de rappel</h2><p class="muted">Clique sur une fiche pour l'ouvrir.</p><div class="grid">`;
  Object.entries(FICHES).forEach(([g,f])=>h+=`<button class="tile" onclick="showFiche('${g}')"><div class="t">${g}. ${esc(f.title)}</div></button>`);
  app.innerHTML=h+`</div>`}
+let SEQPOOL=[];let SEQ=null;
+function idsOf(k){const all=Object.values(ITEMS);
+ if(k==="tenses")return all.filter(x=>x.ex.id.startsWith("t0-")).map(x=>x.id);
+ if(k==="notdone")return all.filter(x=>!P[x.id]&&x.ex.kind!=="questions").map(x=>x.id);
+ return all.filter(x=>x.ex.kind===k).map(x=>x.id)}
+function startSeq(ids,title,back){if(!ids.length)return;SEQ={ids:ids.slice(),i:0,ok:0,ko:[],title,back};go("seq")}
+function seqBack(){const b=SEQ&&SEQ.back;SEQ=null;Array.isArray(b)?go(b[0],b[1]):go(b||"home")}
+function seqView(){if(!SEQ){go("home");return}
+ const n=SEQ.ids.length;
+ if(SEQ.i>=n){app.innerHTML=`<h2>${esc(SEQ.title)}</h2><div class="card"><p class="big"><b>${SEQ.ok}/${n}</b> bonnes réponses</p>${bar({ok:SEQ.ok,ko:n-SEQ.ok,n})}
+  <div class="row">${SEQ.ko.length?`<button class="btn primary" onclick="startSeq(SEQ.ko,'${esc(SEQ.title).replace(/'/g,"\\'")} - erreurs',SEQ.back)">Refaire mes ${SEQ.ko.length} erreurs</button>`:""}<button class="btn" onclick="seqBack()">Terminer</button></div></div>`;return}
+ const x=ITEMS[SEQ.ids[SEQ.i]];
+ app.innerHTML=`<div class="seqtop"><button class="btn" onclick="seqBack()">✕ Arrêter</button><span class="muted">${esc(SEQ.title)}</span><b>Question ${SEQ.i+1} / ${n}</b></div>
+ ${bar({ok:SEQ.i,ko:0,n})}<div id="one"></div><div class="row" style="justify-content:flex-end"><button class="btn" id="skip">Passer</button><button class="btn primary" id="next" style="display:none">Question suivante →</button></div>`;
+ const card=itemCard(x,SEQ.i+1,true,ok=>{if(ok)SEQ.ok++;else if(!SEQ.ko.includes(x.id))SEQ.ko.push(x.id);$("#next").style.display="";$("#skip").style.display="none";if(document.activeElement)document.activeElement.blur()},(ok)=>{if(ok){SEQ.ok++;SEQ.ko=SEQ.ko.filter(i=>i!==x.id)}});
+ $("#one").appendChild(card);
+ const nx=()=>{SEQ.i++;seqView();window.scrollTo(0,0)};$("#next").onclick=nx;$("#skip").onclick=()=>{SEQ.ko.push(x.id);nx()};
+ const f=card.querySelector("input,textarea");if(f)f.focus()}
+document.addEventListener("keydown",ev=>{if(route.v==="seq"&&ev.key==="Enter"&&!["INPUT","TEXTAREA","BUTTON","SELECT"].includes(ev.target.tagName)){const b=$("#next");if(b&&b.style.display===""){ev.preventDefault();b.click()}}});
+let VS={mode:"random",size:10,pool:"all",fr:true,rows:null,checked:false};
+function verbPool(){let vs=VERBS;
+ if(VS.pool==="errors")vs=VERBS.filter(v=>P["verb-"+v[0]]&&!P["verb-"+v[0]].ok);
+ if(VS.pool==="new")vs=VERBS.filter(v=>!P["verb-"+v[0]]);
+ return vs}
+function newVerbRound(){const pool=shuffle(verbPool());const n=VS.size==="all"?pool.length:Math.min(VS.size,pool.length);
+ VS.rows=pool.slice(0,n).map(v=>({v,shown:VS.mode==="base"?0:Math.floor(Math.random()*3)}));VS.checked=false}
+function setVS(k,v){VS[k]=v;newVerbRound();verbsView()}
+function verbsView(){if(!VS.rows)newVerbRound();
+ const st=stat(VERBS.map(v=>"verb-"+v[0]));const ctl=(k,opts)=>`<div class="seg-ctl">${opts.map(([v,l])=>`<button class="${VS[k]===v?"on":""}" onclick='setVS("${k}",${JSON.stringify(v)})'>${l}</button>`).join("")}</div>`;
+ const nErr=VERBS.filter(v=>P["verb-"+v[0]]&&!P["verb-"+v[0]].ok).length;
+ let h=`<h2>Verbes irréguliers</h2><p class="muted">${VERBS.length} verbes. Un verbe est « maîtrisé » quand toute la ligne est juste. ${st.ok}/${st.n} maîtrisés.</p>${bar(st)}
+ <div class="card"><div class="row" style="margin-top:0">${ctl("mode",[["random","Une forme au hasard"],["base","Base verbale donnée"]])}
+ ${ctl("size",[[10,"10"],[20,"20"],["all","Tous"]])}
+ ${ctl("pool",[["all","Tous les verbes"],["new","Jamais faits"],["errors",`À revoir (${nErr})`]])}
+ <label class="muted" style="font-size:14px"><input type="checkbox" ${VS.fr?"checked":""} onchange="VS.fr=this.checked;verbsView()"> sens en français</label></div></div>`;
+ if(!VS.rows.length){app.innerHTML=h+`<div class="empty">Aucun verbe dans cette sélection.</div>`;return}
+ h+=`<table class="vt"><tr><th>Base verbale</th><th>Prétérit</th><th>Participe passé</th></tr>`;
+ VS.rows.forEach((r,i)=>{h+=`<tr>`+[0,1,2].map(j=>`<td>${j===r.shown?`<span class="given">${esc(r.v[j])}</span>`:`<input type="text" data-r="${i}" data-c="${j}" autocomplete="off" autocapitalize="off" spellcheck="false">`}<div class="corr" id="c${i}-${j}"></div></td>`).join("")+`</tr>`;
+  if(VS.fr)h+=`<tr><td colspan="3" class="fr">${esc(r.v[3])}</td></tr>`});
+ h+=`</table><div class="row"><button class="btn primary" id="vcheck">Vérifier</button><button class="btn" onclick="newVerbRound();verbsView()">Nouvelle série</button><span id="vscore" class="muted"></span></div>
+ <p class="muted" style="font-size:14px">Astuce : la touche Entrée passe à la case suivante. Quand deux formes existent (learnt / learned), les deux sont acceptées.</p>`;
+ app.innerHTML=h;
+ const ins=[...app.querySelectorAll("table.vt input")];
+ ins.forEach((el,k)=>el.addEventListener("keydown",ev=>{if(ev.key==="Enter"){ev.preventDefault();if(ins[k+1])ins[k+1].focus();else $("#vcheck").click()}}));
+ if(ins[0])ins[0].focus();
+ $("#vcheck").onclick=()=>{if(VS.checked){newVerbRound();verbsView();return}
+  let good=0;VS.rows.forEach((r,i)=>{let rowOk=true;
+   [0,1,2].forEach(j=>{if(j===r.shown)return;const el=app.querySelector(`input[data-r="${i}"][data-c="${j}"]`);const val=el.value.trim().toLowerCase();
+    const ok=r.v[j].split("/").some(f=>f===val)||val===r.v[j];el.disabled=true;el.classList.add(ok?"right":"wrong");
+    if(!ok){rowOk=false;$(`#c${i}-${j}`).textContent="→ "+r.v[j]}});
+   if(rowOk)good++;record("verb-"+r.v[0],rowOk,"")});
+  VS.checked=true;$("#vscore").innerHTML=`<b>${good}/${VS.rows.length}</b> lignes justes`;$("#vcheck").textContent="Série suivante →"}}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
 function qHtml(q){return esc(q).replace(/___/g,'<span class="blank">&nbsp;</span>').replace(/\*\*(.+?)\*\*/g,'<b class="verb">$1</b>')}
-function itemCard(x,n,showSrc){
+function itemCard(x,n,showSrc,onDone,onOverride){
  const c=document.createElement("div");c.className="card";const p=P[x.id];
  const src=showSrc?`${x.ex.tut?"Tutorial "+x.ex.tut:"Temps"} - ${esc(x.ex.title)}`:"";
  const badge=p?(p.ok?`<span class="badge ok">réussi</span>`:`<span class="badge ko">à refaire</span>`):"";
@@ -163,13 +244,19 @@ function itemCard(x,n,showSrc){
  const inp=c.querySelector("input,textarea,select");
  if(inp&&inp.tagName==="INPUT")inp.addEventListener("keydown",ev=>{if(ev.key==="Enter")check()});
  c.querySelector(".chk").onclick=check;
- function tip(){const g=x.g?` <button class="chip" onclick="showFiche('${x.g}')">Revoir la fiche ${x.g}</button>`:"";
-  return (x.note?`<div class="muted">${esc(x.note)}</div>`:"")+(g?`<div style="margin-top:6px">${g}</div>`:"")}
+ function tip(ok){
+  if(x.dec){return `<div class="box"><h5>La phrase décortiquée</h5><div class="dec">${x.dec.map(([w,l])=>`<div class="seg ${/Auxiliaire|Verbe|Prétérit|Be |Base verbale|Participe|Modal/.test(l)?"v":""}"><span class="w">${esc(w)}</span><span class="l">${esc(l)}</span></div>`).join("")}</div>
+   <p><b>Pourquoi :</b> ${esc(x.why)}</p><p class="muted"><b>Traduction :</b> ${esc(x.fr)}</p></div>
+   <div class="box"><h5>Rappel : ${esc(x.a[0])}</h5>${x.rule}</div>${x.g?`<div class="row"><button class="chip" onclick="showFiche('${x.g}')">Fiche complète ${x.g}</button></div>`:""}`}
+  let h=x.note?`<div class="muted">${esc(x.note)}</div>`:"";
+  if(x.g&&FICHES[x.g])h+=`<details class="box" ${ok?"":"open"}><summary>Rappel détaillé : ${x.g}. ${esc(FICHES[x.g].title)}</summary><div class="fiche">${FICHES[x.g].html}</div></details>`;
+  return h}
  function check(){
   if(c.dataset.done)return;const fb=c.querySelector(".fb");
   if(x.t==="open"){const v=inp.value.trim();
    fb.innerHTML=`<div class="model">${esc(x.a[0])}</div><div class="row"><span>Ta réponse contenait l'essentiel ?</span><button class="btn yes">Oui, réussie</button><button class="btn no">À retravailler</button></div>`;
    fb.querySelector(".yes").onclick=()=>{record(x.id,true,v);done(true)};fb.querySelector(".no").onclick=()=>{record(x.id,false,v);done(false)};
+   if(x.ex.kind==="grammar")fb.insertAdjacentHTML("beforeend",tip(false));
    c.querySelector(".chk").disabled=true;return}
   let v=x.t==="mcq"?(inp&&inp.tagName==="SELECT"?inp.value:sel):inp.value;
   if(!v||!v.trim()){fb.innerHTML=`<span class="muted">Réponds d'abord.</span>`;return}
@@ -177,14 +264,15 @@ function itemCard(x,n,showSrc){
   c.querySelectorAll(".opt").forEach(o=>{if(x.a.includes(o.dataset.v))o.classList.add("right");else if(o.dataset.v===v)o.classList.add("wrong")});
   if(inp)inp.disabled=true;c.querySelector(".chk").disabled=true;
   const others=x.a.length>1?`<div class="muted">Aussi accepté : ${x.a.slice(1).map(esc).join(" / ")}</div>`:"";
-  if(ok)fb.innerHTML=`<div><b>Juste !</b> <span class="ans">${esc(v)}</span></div>${others}${tip()}`;
-  else{fb.innerHTML=`<div>Réponse attendue : <span class="ans">${esc(x.a[0])}</span></div>${others}${tip()}`+
+  if(ok)fb.innerHTML=`<div><b>Juste !</b> <span class="ans">${esc(v)}</span></div>${others}${tip(true)}`;
+  else{fb.innerHTML=`<div>Réponse attendue : <span class="ans">${esc(x.a[0])}</span></div>${others}${tip(false)}`+
    (x.t!=="mcq"?`<div class="row"><button class="btn ov">En fait j'avais bon (autre formulation correcte)</button></div>`:"");
-   const ov=fb.querySelector(".ov");if(ov)ov.onclick=()=>{override(x.id);done(true);ov.remove()}}
+   const ov=fb.querySelector(".ov");if(ov)ov.onclick=()=>{override(x.id);mark(true);ov.remove();if(onOverride)onOverride(true)}}
   done(ok)}
- function done(ok){c.classList.remove("ok","ko");c.classList.add(ok?"ok":"ko");c.dataset.done=1;
+ function mark(ok){c.classList.remove("ok","ko");c.classList.add(ok?"ok":"ko");c.dataset.done=1;
   c.querySelector(".bd").innerHTML=ok?`<span class="badge ok">réussi</span>`:`<span class="badge ko">à refaire</span>`;
   c.querySelectorAll(".fb .yes,.fb .no").forEach(b=>b.disabled=true)}
+ function done(ok){mark(ok);if(onDone)onDone(ok)}
  return c}
 
 function resetEx(id){if(!confirmSafe("Effacer ta progression sur cet exercice ?"))return;EXERCISES.find(e=>e.id===id).items.forEach(x=>delete P[x.id]);save();render()}

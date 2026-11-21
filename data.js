@@ -31,6 +31,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Some councils",
+      "Sujet"
+     ],
+     [
+      "have",
+      "Auxiliaire have (présent)"
+     ],
+     [
+      "run up",
+      "Participe passé de run up"
+     ],
+     [
+      "huge debts",
+      "Complément"
+     ],
+     [
+      "in the last decade",
+      "Repère de temps"
+     ]
+    ],
+    "why": "have + participe passé = present perfect. « In the last decade » désigne une période qui va jusqu'à aujourd'hui : les dettes accumulées pèsent encore maintenant.",
+    "fr": "Certains conseils ont accumulé d'énormes dettes au cours de la dernière décennie.",
+    "rule": "<p><b>Forme :</b> <b>have / has + participe passé</b> : <i>Performance has declined.</i></p><p><b>Négation :</b> have / has not + participe passé.</p><p><b>Question :</b> Have / Has + sujet + participe passé ?</p><p><b>Quand l'utiliser :</b> action passée qui a un lien avec le présent (résultat visible, période pas terminée), bilan.</p><p><b>Mots repères :</b> since, for, over the past…, in recent years, already, yet, so far, ever, never.</p><p><b>En français :</b> passé composé, ou présent avec « depuis ».</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-1"
    },
@@ -54,6 +79,27 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Mills and Laity",
+      "Sujet"
+     ],
+     [
+      "spent",
+      "Prétérit irrégulier de spend"
+     ],
+     [
+      "years campaigning",
+      "Complément"
+     ],
+     [
+      "for the introduction of Martha's rule",
+      "Complément"
+     ]
+    ],
+    "why": "spend → spent (verbe irrégulier). Une seule forme verbale, sans auxiliaire, pour une action passée et terminée : prétérit.",
+    "fr": "Mills et Laity ont passé des années à militer pour l'adoption de la règle de Martha.",
+    "rule": "<p><b>Forme :</b> <b>verbe + -ed</b> ou forme irrégulière (spent, made, stood) : <i>Ford introduced…</i></p><p><b>Négation :</b> did not + base : <i>He didn't introduce.</i></p><p><b>Question :</b> Did + sujet + base ? <i>Did he introduce?</i></p><p><b>Quand l'utiliser :</b> action passée, terminée, située à un moment précis ou dans un récit.</p><p><b>Mots repères :</b> yesterday, last year, in 1926, ago, at the time, when…</p><p><b>En français :</b> passé composé ou passé simple, parfois imparfait.</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-2"
    },
@@ -77,6 +123,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Many school students protesting",
+      "Sujet"
+     ],
+     [
+      "have",
+      "Auxiliaire have (présent)"
+     ],
+     [
+      "accused",
+      "Participe passé de accuse"
+     ],
+     [
+      "the state",
+      "Complément"
+     ],
+     [
+      "of disengaging from secondary education",
+      "Complément"
+     ]
+    ],
+    "why": "have + participe passé = present perfect. Les accusations sont récentes et toujours d'actualité.",
+    "fr": "De nombreux lycéens mobilisés ont accusé l'État de se désengager de l'enseignement secondaire.",
+    "rule": "<p><b>Forme :</b> <b>have / has + participe passé</b> : <i>Performance has declined.</i></p><p><b>Négation :</b> have / has not + participe passé.</p><p><b>Question :</b> Have / Has + sujet + participe passé ?</p><p><b>Quand l'utiliser :</b> action passée qui a un lien avec le présent (résultat visible, période pas terminée), bilan.</p><p><b>Mots repères :</b> since, for, over the past…, in recent years, already, yet, so far, ever, never.</p><p><b>En français :</b> passé composé, ou présent avec « depuis ».</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-3"
    },
@@ -100,6 +171,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Sophia",
+      "Sujet"
+     ],
+     [
+      "was",
+      "Auxiliaire be au prétérit"
+     ],
+     [
+      "standing",
+      "Verbe en -ing"
+     ],
+     [
+      "on the frontline of the barricade",
+      "Complément"
+     ],
+     [
+      "when the police arrived",
+      "Autre action, au prétérit"
+     ]
+    ],
+    "why": "was + -ing = prétérit continu : action en cours dans le passé (elle se tenait là) quand une autre action, au prétérit simple, survient (arrived).",
+    "fr": "Sophia se tenait en première ligne de la barricade quand la police est arrivée.",
+    "rule": "<p><b>Forme :</b> <b>was / were + verbe-ing</b> : <i>She was blocking the entrance.</i></p><p><b>Négation :</b> was / were not + -ing.</p><p><b>Question :</b> Was / Were + sujet + -ing ?</p><p><b>Quand l'utiliser :</b> action en cours à un moment du passé, souvent interrompue par une autre action au prétérit, ou décor d'un récit.</p><p><b>Mots repères :</b> while, when, at that time, at the time.</p><p><b>En français :</b> imparfait (« était en train de »).</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-4"
    },
@@ -123,6 +219,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "The French government",
+      "Sujet"
+     ],
+     [
+      "is",
+      "Auxiliaire be au présent"
+     ],
+     [
+      "struggling",
+      "Verbe en -ing"
+     ],
+     [
+      "to deal with its worst crisis",
+      "Complément"
+     ],
+     [
+      "in months",
+      "Repère"
+     ]
+    ],
+    "why": "is + -ing = présent continu : une situation en cours en ce moment.",
+    "fr": "Le gouvernement français peine à faire face à sa pire crise depuis des mois.",
+    "rule": "<p><b>Forme :</b> <b>am / is / are + verbe-ing</b> : <i>They are protesting.</i></p><p><b>Négation :</b> am / is / are not + -ing.</p><p><b>Question :</b> Am / Is / Are + sujet + -ing ?</p><p><b>Quand l'utiliser :</b> action en cours en ce moment, situation temporaire, évolution (is turning, is growing).</p><p><b>Mots repères :</b> now, at the moment, currently, this week, increasingly.</p><p><b>En français :</b> présent, ou « être en train de ».</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-5"
    },
@@ -146,6 +267,27 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Local authorities",
+      "Sujet"
+     ],
+     [
+      "provide",
+      "Base verbale, pas de -s (sujet pluriel)"
+     ],
+     [
+      "many essential public services",
+      "Complément"
+     ],
+     [
+      "on a daily basis",
+      "Repère d'habitude"
+     ]
+    ],
+    "why": "Base verbale seule = présent simple. « On a daily basis » indique une habitude, une action régulière.",
+    "fr": "Les collectivités locales assurent chaque jour de nombreux services publics essentiels.",
+    "rule": "<p><b>Forme :</b> base verbale (+ <b>-s</b> à la 3e pers. du singulier) : <i>She works.</i></p><p><b>Négation :</b> do / does not + base : <i>She doesn't work.</i></p><p><b>Question :</b> Do / Does + sujet + base ? <i>Does she work?</i></p><p><b>Quand l'utiliser :</b> habitudes, vérités générales, règles, états (be, know, matter…).</p><p><b>Mots repères :</b> always, usually, every day, on a daily basis, often, never.</p><p><b>En français :</b> présent.</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-6"
    },
@@ -169,6 +311,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "By the time the minister addressed the issue",
+      "Repère passé (prétérit)"
+     ],
+     [
+      "students",
+      "Sujet"
+     ],
+     [
+      "had been",
+      "Auxiliaires had + been"
+     ],
+     [
+      "protesting",
+      "Verbe en -ing"
+     ],
+     [
+      "for several days",
+      "Durée"
+     ]
+    ],
+    "why": "had been + -ing = past perfect continu : une action qui durait depuis un certain temps (for several days) avant un moment du passé (addressed).",
+    "fr": "Au moment où le ministre s'est saisi du problème, les élèves manifestaient depuis plusieurs jours.",
+    "rule": "<p><b>Forme :</b> <b>had been + verbe-ing</b> : <i>Students had been protesting for days.</i></p><p><b>Négation :</b> had not been + -ing.</p><p><b>Question :</b> Had + sujet + been + -ing ?</p><p><b>Quand l'utiliser :</b> action qui durait depuis un certain temps avant un moment du passé.</p><p><b>Mots repères :</b> for + durée, since, by the time + prétérit.</p><p><b>En français :</b> imparfait + « depuis » : « ils manifestaient depuis… ».</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-7"
    },
@@ -192,6 +359,35 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Before the latest reform was announced",
+      "Repère passé (prétérit)"
+     ],
+     [
+      "several councils",
+      "Sujet"
+     ],
+     [
+      "had",
+      "Auxiliaire had"
+     ],
+     [
+      "already",
+      "Adverbe"
+     ],
+     [
+      "warned",
+      "Participe passé de warn"
+     ],
+     [
+      "that further restructuring could increase costs",
+      "Complément"
+     ]
+    ],
+    "why": "had + participe passé = past perfect : l'avertissement a eu lieu AVANT une autre action passée (was announced).",
+    "fr": "Avant l'annonce de la dernière réforme, plusieurs conseils avaient déjà averti que…",
+    "rule": "<p><b>Forme :</b> <b>had + participe passé</b> : <i>They had already warned.</i></p><p><b>Négation :</b> had not + participe passé.</p><p><b>Question :</b> Had + sujet + participe passé ?</p><p><b>Quand l'utiliser :</b> « passé du passé » : action antérieure à une autre action passée.</p><p><b>Mots repères :</b> before, by the time + prétérit, already, after, when.</p><p><b>En français :</b> plus-que-parfait (« avaient averti »).</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-8"
    },
@@ -215,6 +411,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G2",
+    "dec": [
+     [
+      "By March 2028",
+      "Repère futur (by + date)"
+     ],
+     [
+      "NHS England",
+      "Sujet"
+     ],
+     [
+      "will have",
+      "Auxiliaires will + have"
+     ],
+     [
+      "completed",
+      "Participe passé de complete"
+     ],
+     [
+      "the rollout",
+      "Complément"
+     ]
+    ],
+    "why": "will have + participe passé = futur antérieur : l'action sera terminée avant un moment futur (by March 2028).",
+    "fr": "D'ici mars 2028, NHS England aura achevé le déploiement.",
+    "rule": "<p><b>Forme :</b> <b>will have + participe passé</b> : <i>NHS England will have completed the rollout.</i></p><p><b>Négation :</b> will not have + participe passé.</p><p><b>Question :</b> Will + sujet + have + participe passé ?</p><p><b>Quand l'utiliser :</b> action qui sera terminée avant un moment futur.</p><p><b>Mots repères :</b> by + date, by the time + présent.</p><p><b>En français :</b> futur antérieur (« aura achevé »).</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-9"
    },
@@ -238,6 +459,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Some councils",
+      "Sujet"
+     ],
+     [
+      "have been",
+      "Auxiliaires have + been"
+     ],
+     [
+      "facing",
+      "Verbe en -ing"
+     ],
+     [
+      "serious financial difficulties",
+      "Complément"
+     ],
+     [
+      "for several years",
+      "Durée"
+     ]
+    ],
+    "why": "have been + -ing = present perfect continu : une action commencée dans le passé et qui dure encore (for several years). En français : présent + « depuis ».",
+    "fr": "Certains conseils connaissent de graves difficultés financières depuis plusieurs années.",
+    "rule": "<p><b>Forme :</b> <b>have / has been + verbe-ing</b> : <i>Councils have been facing difficulties.</i></p><p><b>Négation :</b> have / has not been + -ing.</p><p><b>Question :</b> Have / Has + sujet + been + -ing ?</p><p><b>Quand l'utiliser :</b> action commencée dans le passé qui dure encore, on insiste sur la durée.</p><p><b>Mots repères :</b> for + durée, since + point de départ, how long…?</p><p><b>En français :</b> présent + « depuis » : « ils connaissent des difficultés depuis… ».</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-10"
    },
@@ -261,6 +507,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "In 1926",
+      "Date précise du passé"
+     ],
+     [
+      "Henry Ford",
+      "Sujet"
+     ],
+     [
+      "introduced",
+      "Verbe + -ed"
+     ],
+     [
+      "a five-day working week",
+      "Complément"
+     ],
+     [
+      "in his factories",
+      "Complément"
+     ]
+    ],
+    "why": "verbe + -ed = prétérit. Une date passée précise (in 1926) impose le prétérit.",
+    "fr": "En 1926, Henry Ford a instauré la semaine de cinq jours dans ses usines.",
+    "rule": "<p><b>Forme :</b> <b>verbe + -ed</b> ou forme irrégulière (spent, made, stood) : <i>Ford introduced…</i></p><p><b>Négation :</b> did not + base : <i>He didn't introduce.</i></p><p><b>Question :</b> Did + sujet + base ? <i>Did he introduce?</i></p><p><b>Quand l'utiliser :</b> action passée, terminée, située à un moment précis ou dans un récit.</p><p><b>Mots repères :</b> yesterday, last year, in 1926, ago, at the time, when…</p><p><b>En français :</b> passé composé ou passé simple, parfois imparfait.</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-11"
    },
@@ -284,6 +555,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Friday",
+      "Sujet"
+     ],
+     [
+      "is",
+      "Auxiliaire be au présent"
+     ],
+     [
+      "rapidly",
+      "Adverbe"
+     ],
+     [
+      "turning",
+      "Verbe en -ing"
+     ],
+     [
+      "into the modern Saint Monday",
+      "Complément"
+     ]
+    ],
+    "why": "is + -ing = présent continu : une évolution en cours en ce moment.",
+    "fr": "Le vendredi est en train de devenir la Saint-Lundi moderne.",
+    "rule": "<p><b>Forme :</b> <b>am / is / are + verbe-ing</b> : <i>They are protesting.</i></p><p><b>Négation :</b> am / is / are not + -ing.</p><p><b>Question :</b> Am / Is / Are + sujet + -ing ?</p><p><b>Quand l'utiliser :</b> action en cours en ce moment, situation temporaire, évolution (is turning, is growing).</p><p><b>Mots repères :</b> now, at the moment, currently, this week, increasingly.</p><p><b>En français :</b> présent, ou « être en train de ».</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-12"
    },
@@ -307,6 +603,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Since 2024",
+      "Repère : point de départ"
+     ],
+     [
+      "Spain",
+      "Sujet"
+     ],
+     [
+      "has been",
+      "Auxiliaires has + been"
+     ],
+     [
+      "promoting",
+      "Verbe en -ing"
+     ],
+     [
+      "cooperation programmes",
+      "Complément"
+     ]
+    ],
+    "why": "has been + -ing = present perfect continu. « Since 2024 » : l'action a commencé en 2024 et continue aujourd'hui.",
+    "fr": "Depuis 2024, l'Espagne développe des programmes de coopération.",
+    "rule": "<p><b>Forme :</b> <b>have / has been + verbe-ing</b> : <i>Councils have been facing difficulties.</i></p><p><b>Négation :</b> have / has not been + -ing.</p><p><b>Question :</b> Have / Has + sujet + been + -ing ?</p><p><b>Quand l'utiliser :</b> action commencée dans le passé qui dure encore, on insiste sur la durée.</p><p><b>Mots repères :</b> for + durée, since + point de départ, how long…?</p><p><b>En français :</b> présent + « depuis » : « ils connaissent des difficultés depuis… ».</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-13"
    },
@@ -330,6 +651,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G2",
+    "dec": [
+     [
+      "When our younger child starts secondary school",
+      "Subordonnée au présent"
+     ],
+     [
+      "it",
+      "Sujet"
+     ],
+     [
+      "will",
+      "Auxiliaire will"
+     ],
+     [
+      "cost",
+      "Base verbale"
+     ],
+     [
+      "us nearly £1,100 a year more",
+      "Complément"
+     ]
+    ],
+    "why": "will + base verbale = futur. Remarque : après when, on met le présent (starts), pas will.",
+    "fr": "Quand notre cadet entrera au collège, cela nous coûtera près de 1 100 livres de plus par an.",
+    "rule": "<p><b>Forme :</b> <b>will + base verbale</b> : <i>It will cost us more.</i></p><p><b>Négation :</b> will not (won't) + base.</p><p><b>Question :</b> Will + sujet + base ?</p><p><b>Quand l'utiliser :</b> prédiction, décision, futur. Après if, when, until, by the time : présent, pas will.</p><p><b>Mots repères :</b> tomorrow, next year, soon, in the coming years.</p><p><b>En français :</b> futur simple.</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-14"
    },
@@ -353,6 +699,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Student performance",
+      "Sujet"
+     ],
+     [
+      "has",
+      "Auxiliaire has (3e pers.)"
+     ],
+     [
+      "declined",
+      "Participe passé de decline"
+     ],
+     [
+      "steadily",
+      "Adverbe"
+     ],
+     [
+      "over the past decade",
+      "Repère de temps"
+     ]
+    ],
+    "why": "has + participe passé = present perfect. « Over the past decade » : période qui va jusqu'à aujourd'hui.",
+    "fr": "Les résultats des élèves ont régulièrement baissé au cours de la dernière décennie.",
+    "rule": "<p><b>Forme :</b> <b>have / has + participe passé</b> : <i>Performance has declined.</i></p><p><b>Négation :</b> have / has not + participe passé.</p><p><b>Question :</b> Have / Has + sujet + participe passé ?</p><p><b>Quand l'utiliser :</b> action passée qui a un lien avec le présent (résultat visible, période pas terminée), bilan.</p><p><b>Mots repères :</b> since, for, over the past…, in recent years, already, yet, so far, ever, never.</p><p><b>En français :</b> passé composé, ou présent avec « depuis ».</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-15"
    },
@@ -376,6 +747,27 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Spanish students",
+      "Sujet"
+     ],
+     [
+      "logged",
+      "Verbe + -ed"
+     ],
+     [
+      "their worst ever performance",
+      "Complément"
+     ],
+     [
+      "since PISA testing began in 2000",
+      "Subordonnée au prétérit"
+     ]
+    ],
+    "why": "logged = prétérit : il s'agit d'un résultat ponctuel et terminé. Piège : since ne porte pas sur logged mais sur began (« depuis que les tests ont commencé »).",
+    "fr": "Les élèves espagnols ont obtenu leurs pires résultats depuis le début des tests PISA en 2000.",
+    "rule": "<p><b>Forme :</b> <b>verbe + -ed</b> ou forme irrégulière (spent, made, stood) : <i>Ford introduced…</i></p><p><b>Négation :</b> did not + base : <i>He didn't introduce.</i></p><p><b>Question :</b> Did + sujet + base ? <i>Did he introduce?</i></p><p><b>Quand l'utiliser :</b> action passée, terminée, située à un moment précis ou dans un récit.</p><p><b>Mots repères :</b> yesterday, last year, in 1926, ago, at the time, when…</p><p><b>En français :</b> passé composé ou passé simple, parfois imparfait.</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-16"
    },
@@ -399,6 +791,39 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Protesters",
+      "Sujet"
+     ],
+     [
+      "argued",
+      "Verbe introducteur au prétérit"
+     ],
+     [
+      "that they",
+      "Sujet"
+     ],
+     [
+      "had been",
+      "Auxiliaires had + been"
+     ],
+     [
+      "waiting",
+      "Verbe en -ing"
+     ],
+     [
+      "for meaningful reform",
+      "Complément"
+     ],
+     [
+      "for years",
+      "Durée"
+     ]
+    ],
+    "why": "had been + -ing = past perfect continu : l'attente durait depuis des années au moment où ils parlaient (argued).",
+    "fr": "Les manifestants affirmaient attendre une véritable réforme depuis des années.",
+    "rule": "<p><b>Forme :</b> <b>had been + verbe-ing</b> : <i>Students had been protesting for days.</i></p><p><b>Négation :</b> had not been + -ing.</p><p><b>Question :</b> Had + sujet + been + -ing ?</p><p><b>Quand l'utiliser :</b> action qui durait depuis un certain temps avant un moment du passé.</p><p><b>Mots repères :</b> for + durée, since, by the time + prétérit.</p><p><b>En français :</b> imparfait + « depuis » : « ils manifestaient depuis… ».</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-17"
    },
@@ -422,6 +847,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Critics argue that",
+      "Introduction"
+     ],
+     [
+      "operators",
+      "Sujet"
+     ],
+     [
+      "are",
+      "Auxiliaire be au présent"
+     ],
+     [
+      "undermining",
+      "Verbe en -ing"
+     ],
+     [
+      "government guidance",
+      "Complément"
+     ]
+    ],
+    "why": "are + -ing = présent continu : ce que les opérateurs sont en train de faire actuellement.",
+    "fr": "Les détracteurs estiment que les opérateurs sapent les recommandations du gouvernement.",
+    "rule": "<p><b>Forme :</b> <b>am / is / are + verbe-ing</b> : <i>They are protesting.</i></p><p><b>Négation :</b> am / is / are not + -ing.</p><p><b>Question :</b> Am / Is / Are + sujet + -ing ?</p><p><b>Quand l'utiliser :</b> action en cours en ce moment, situation temporaire, évolution (is turning, is growing).</p><p><b>Mots repères :</b> now, at the moment, currently, this week, increasingly.</p><p><b>En français :</b> présent, ou « être en train de ».</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-18"
    },
@@ -445,6 +895,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "The b_line card",
+      "Sujet (3e pers. du sing.)"
+     ],
+     [
+      "caps",
+      "Base verbale + -s"
+     ],
+     [
+      "single fares",
+      "Complément"
+     ],
+     [
+      "at £1.50",
+      "Complément"
+     ],
+     [
+      "for those aged 18 and under",
+      "Complément"
+     ]
+    ],
+    "why": "base verbale + -s = présent simple : une règle, un fonctionnement permanent.",
+    "fr": "La carte b_line plafonne le prix du trajet simple à 1,50 £ pour les 18 ans et moins.",
+    "rule": "<p><b>Forme :</b> base verbale (+ <b>-s</b> à la 3e pers. du singulier) : <i>She works.</i></p><p><b>Négation :</b> do / does not + base : <i>She doesn't work.</i></p><p><b>Question :</b> Do / Does + sujet + base ? <i>Does she work?</i></p><p><b>Quand l'utiliser :</b> habitudes, vérités générales, règles, états (be, know, matter…).</p><p><b>Mots repères :</b> always, usually, every day, on a daily basis, often, never.</p><p><b>En français :</b> présent.</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-19"
    },
@@ -468,6 +943,35 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "While",
+      "Conjonction : pendant que"
+     ],
+     [
+      "she",
+      "Sujet"
+     ],
+     [
+      "was",
+      "Auxiliaire be au prétérit"
+     ],
+     [
+      "blocking",
+      "Verbe en -ing"
+     ],
+     [
+      "the school entrance",
+      "Complément"
+     ],
+     [
+      "riot police stood guard outside",
+      "Proposition au prétérit"
+     ]
+    ],
+    "why": "was + -ing = prétérit continu : action en cours dans le passé, souvent introduite par while.",
+    "fr": "Pendant qu'elle bloquait l'entrée du lycée, les CRS montaient la garde dehors.",
+    "rule": "<p><b>Forme :</b> <b>was / were + verbe-ing</b> : <i>She was blocking the entrance.</i></p><p><b>Négation :</b> was / were not + -ing.</p><p><b>Question :</b> Was / Were + sujet + -ing ?</p><p><b>Quand l'utiliser :</b> action en cours à un moment du passé, souvent interrompue par une autre action au prétérit, ou décor d'un récit.</p><p><b>Mots repères :</b> while, when, at that time, at the time.</p><p><b>En français :</b> imparfait (« était en train de »).</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-20"
    },
@@ -491,6 +995,27 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G2",
+    "dec": [
+     [
+      "By the time the new structure comes into force",
+      "Repère futur"
+     ],
+     [
+      "several existing bodies",
+      "Sujet"
+     ],
+     [
+      "will have",
+      "Auxiliaires will + have"
+     ],
+     [
+      "disappeared",
+      "Participe passé de disappear"
+     ]
+    ],
+    "why": "will have + participe passé = futur antérieur : ce sera terminé avant l'entrée en vigueur. Après by the time, présent (comes).",
+    "fr": "D'ici l'entrée en vigueur de la nouvelle structure, plusieurs organismes auront disparu.",
+    "rule": "<p><b>Forme :</b> <b>will have + participe passé</b> : <i>NHS England will have completed the rollout.</i></p><p><b>Négation :</b> will not have + participe passé.</p><p><b>Question :</b> Will + sujet + have + participe passé ?</p><p><b>Quand l'utiliser :</b> action qui sera terminée avant un moment futur.</p><p><b>Mots repères :</b> by + date, by the time + présent.</p><p><b>En français :</b> futur antérieur (« aura achevé »).</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-21"
    },
@@ -514,6 +1039,27 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "We",
+      "Sujet"
+     ],
+     [
+      "made",
+      "Prétérit irrégulier de make"
+     ],
+     [
+      "the choice",
+      "Complément"
+     ],
+     [
+      "not to give our daughter a smartphone",
+      "Complément"
+     ]
+    ],
+    "why": "make → made (irrégulier). Décision prise dans le passé, terminée : prétérit.",
+    "fr": "« Nous avons fait le choix de ne pas donner de smartphone à notre fille. »",
+    "rule": "<p><b>Forme :</b> <b>verbe + -ed</b> ou forme irrégulière (spent, made, stood) : <i>Ford introduced…</i></p><p><b>Négation :</b> did not + base : <i>He didn't introduce.</i></p><p><b>Question :</b> Did + sujet + base ? <i>Did he introduce?</i></p><p><b>Quand l'utiliser :</b> action passée, terminée, située à un moment précis ou dans un récit.</p><p><b>Mots repères :</b> yesterday, last year, in 1926, ago, at the time, when…</p><p><b>En français :</b> passé composé ou passé simple, parfois imparfait.</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-22"
    },
@@ -537,6 +1083,35 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Many students said",
+      "Verbe introducteur au prétérit"
+     ],
+     [
+      "they",
+      "Sujet"
+     ],
+     [
+      "had",
+      "Auxiliaire had"
+     ],
+     [
+      "become",
+      "Participe passé de become"
+     ],
+     [
+      "increasingly frustrated",
+      "Attribut"
+     ],
+     [
+      "before joining the protests",
+      "Repère d'antériorité"
+     ]
+    ],
+    "why": "had + participe passé = past perfect : la frustration est apparue AVANT qu'ils rejoignent le mouvement.",
+    "fr": "Beaucoup d'élèves ont dit qu'ils étaient devenus de plus en plus frustrés avant de rejoindre le mouvement.",
+    "rule": "<p><b>Forme :</b> <b>had + participe passé</b> : <i>They had already warned.</i></p><p><b>Négation :</b> had not + participe passé.</p><p><b>Question :</b> Had + sujet + participe passé ?</p><p><b>Quand l'utiliser :</b> « passé du passé » : action antérieure à une autre action passée.</p><p><b>Mots repères :</b> before, by the time + prétérit, already, after, when.</p><p><b>En français :</b> plus-que-parfait (« avaient averti »).</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-23"
    },
@@ -560,6 +1135,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Over the past century",
+      "Repère de temps"
+     ],
+     [
+      "working conditions",
+      "Sujet"
+     ],
+     [
+      "have",
+      "Auxiliaire have (présent)"
+     ],
+     [
+      "changed",
+      "Participe passé de change"
+     ],
+     [
+      "considerably",
+      "Adverbe"
+     ]
+    ],
+    "why": "have + participe passé = present perfect. « Over the past century » : période qui va jusqu'à aujourd'hui.",
+    "fr": "Au cours du siècle dernier, les conditions de travail ont considérablement changé.",
+    "rule": "<p><b>Forme :</b> <b>have / has + participe passé</b> : <i>Performance has declined.</i></p><p><b>Négation :</b> have / has not + participe passé.</p><p><b>Question :</b> Have / Has + sujet + participe passé ?</p><p><b>Quand l'utiliser :</b> action passée qui a un lien avec le présent (résultat visible, période pas terminée), bilan.</p><p><b>Mots repères :</b> since, for, over the past…, in recent years, already, yet, so far, ever, never.</p><p><b>En français :</b> passé composé, ou présent avec « depuis ».</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-24"
    },
@@ -583,6 +1183,31 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G2",
+    "dec": [
+     [
+      "Next year",
+      "Repère futur"
+     ],
+     [
+      "the government",
+      "Sujet"
+     ],
+     [
+      "will",
+      "Auxiliaire will"
+     ],
+     [
+      "publish",
+      "Base verbale"
+     ],
+     [
+      "a new action plan",
+      "Complément"
+     ]
+    ],
+    "why": "will + base verbale = futur simple.",
+    "fr": "L'année prochaine, le gouvernement publiera un nouveau plan d'action.",
+    "rule": "<p><b>Forme :</b> <b>will + base verbale</b> : <i>It will cost us more.</i></p><p><b>Négation :</b> will not (won't) + base.</p><p><b>Question :</b> Will + sujet + base ?</p><p><b>Quand l'utiliser :</b> prédiction, décision, futur. Après if, when, until, by the time : présent, pas will.</p><p><b>Mots repères :</b> tomorrow, next year, soon, in the coming years.</p><p><b>En français :</b> futur simple.</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-25"
    },
@@ -606,6 +1231,27 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Local councils",
+      "Sujet"
+     ],
+     [
+      "are",
+      "Auxiliaire be au présent"
+     ],
+     [
+      "operating",
+      "Verbe en -ing"
+     ],
+     [
+      "under severe fiscal constraints",
+      "Complément"
+     ]
+    ],
+    "why": "are + -ing = présent continu : une situation actuelle, temporaire.",
+    "fr": "Les conseils locaux fonctionnent sous de fortes contraintes budgétaires.",
+    "rule": "<p><b>Forme :</b> <b>am / is / are + verbe-ing</b> : <i>They are protesting.</i></p><p><b>Négation :</b> am / is / are not + -ing.</p><p><b>Question :</b> Am / Is / Are + sujet + -ing ?</p><p><b>Quand l'utiliser :</b> action en cours en ce moment, situation temporaire, évolution (is turning, is growing).</p><p><b>Mots repères :</b> now, at the moment, currently, this week, increasingly.</p><p><b>En français :</b> présent, ou « être en train de ».</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-26"
    },
@@ -629,6 +1275,35 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "At the time",
+      "Repère passé"
+     ],
+     [
+      "teachers",
+      "Sujet"
+     ],
+     [
+      "were",
+      "Auxiliaire be au prétérit (pluriel)"
+     ],
+     [
+      "complaining",
+      "Verbe en -ing"
+     ],
+     [
+      "about overcrowded classes",
+      "Complément"
+     ],
+     [
+      "every week",
+      "Répétition"
+     ]
+    ],
+    "why": "were + -ing = prétérit continu : une action qui se déroulait, se répétait à cette époque.",
+    "fr": "À l'époque, les enseignants se plaignaient chaque semaine des classes surchargées.",
+    "rule": "<p><b>Forme :</b> <b>was / were + verbe-ing</b> : <i>She was blocking the entrance.</i></p><p><b>Négation :</b> was / were not + -ing.</p><p><b>Question :</b> Was / Were + sujet + -ing ?</p><p><b>Quand l'utiliser :</b> action en cours à un moment du passé, souvent interrompue par une autre action au prétérit, ou décor d'un récit.</p><p><b>Mots repères :</b> while, when, at that time, at the time.</p><p><b>En français :</b> imparfait (« était en train de »).</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-27"
    },
@@ -652,6 +1327,27 @@ window.EXERCISES=[
      "Futur antérieur (will have + participe passé)"
     ],
     "g": "G1",
+    "dec": [
+     [
+      "Most troubling",
+      "Attribut placé en tête"
+     ],
+     [
+      "is",
+      "Be au présent simple"
+     ],
+     [
+      "the decline in the very skills",
+      "Sujet réel"
+     ],
+     [
+      "that matter most in the AI age",
+      "Relative"
+     ]
+    ],
+    "why": "is = présent simple de be. Phrase inversée : « The decline … is most troubling ». Le présent simple sert à un constat général.",
+    "fr": "Le plus préoccupant est le recul des compétences qui comptent le plus à l'ère de l'IA.",
+    "rule": "<p><b>Forme :</b> base verbale (+ <b>-s</b> à la 3e pers. du singulier) : <i>She works.</i></p><p><b>Négation :</b> do / does not + base : <i>She doesn't work.</i></p><p><b>Question :</b> Do / Does + sujet + base ? <i>Does she work?</i></p><p><b>Quand l'utiliser :</b> habitudes, vérités générales, règles, états (be, know, matter…).</p><p><b>Mots repères :</b> always, usually, every day, on a daily basis, often, never.</p><p><b>En français :</b> présent.</p>",
     "layout": "wrap",
     "id": "t0-1-tenses-28"
    }
@@ -685,6 +1381,27 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "Martha's rule",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "is being",
+      "Be au présent continu"
+     ],
+     [
+      "expanded",
+      "Participe passé de expand"
+     ],
+     [
+      "to every A&E in England",
+      "Complément"
+     ]
+    ],
+    "why": "is being + participe passé = présent continu passif. Actif équivalent : « The NHS is expanding Martha's rule. »",
+    "fr": "La règle de Martha est en cours d'extension à tous les services d'urgences d'Angleterre.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> am / is / are <b>being</b> + participe passé</p><p><b>Temps actif correspondant :</b> présent continu</p><p><b>Exemple :</b> <i>The budget is being cut. (actif : The government is cutting the budget.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-1"
    },
@@ -706,6 +1423,23 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "Hundreds of young people",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "have been",
+      "Be au present perfect"
+     ],
+     [
+      "arrested",
+      "Participe passé de arrest"
+     ]
+    ],
+    "why": "have been + participe passé = present perfect passif. Actif : « Police have arrested hundreds of young people. »",
+    "fr": "Des centaines de jeunes ont été interpellés.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> have / has <b>been</b> + participe passé</p><p><b>Temps actif correspondant :</b> present perfect</p><p><b>Exemple :</b> <i>Students have been arrested. (actif : Police have arrested students.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-2"
    },
@@ -727,6 +1461,31 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "She would probably have survived if",
+      "Principale (3e conditionnel)"
+     ],
+     [
+      "she",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "had been",
+      "Be au past perfect"
+     ],
+     [
+      "moved",
+      "Participe passé de move"
+     ],
+     [
+      "to the intensive care unit",
+      "Complément"
+     ]
+    ],
+    "why": "had been + participe passé = past perfect passif, ici dans un conditionnel de type 3. Actif : « if doctors had moved her ».",
+    "fr": "Elle aurait probablement survécu si elle avait été transférée en réanimation.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> had <b>been</b> + participe passé</p><p><b>Temps actif correspondant :</b> past perfect</p><p><b>Exemple :</b> <i>Schools had been blocked. (actif : Students had blocked schools.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-3"
    },
@@ -748,6 +1507,27 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "A phased rollout",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "will be",
+      "Be au futur"
+     ],
+     [
+      "completed",
+      "Participe passé de complete"
+     ],
+     [
+      "by March 2028",
+      "Repère futur"
+     ]
+    ],
+    "why": "will be + participe passé = futur passif. Actif : « NHS England will complete a phased rollout. »",
+    "fr": "Un déploiement progressif sera achevé d'ici mars 2028.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> will <b>be</b> + participe passé</p><p><b>Temps actif correspondant :</b> futur</p><p><b>Exemple :</b> <i>The rollout will be completed. (actif : NHS England will complete the rollout.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-4"
    },
@@ -769,6 +1549,31 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "In June this year",
+      "Repère passé"
+     ],
+     [
+      "the initiative",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "was",
+      "Be au prétérit"
+     ],
+     [
+      "expanded",
+      "Participe passé de expand"
+     ],
+     [
+      "to every maternity unit",
+      "Complément"
+     ]
+    ],
+    "why": "was + participe passé = prétérit passif.",
+    "fr": "En juin dernier, le dispositif a été étendu à toutes les maternités.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> was / were + participe passé</p><p><b>Temps actif correspondant :</b> prétérit</p><p><b>Exemple :</b> <i>Schools were closed. (actif : The authorities closed schools.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-5"
    },
@@ -790,6 +1595,27 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "The education budget",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "is being",
+      "Be au présent continu"
+     ],
+     [
+      "cut",
+      "Participe passé de cut (irrégulier)"
+     ],
+     [
+      "to shreds",
+      "Complément"
+     ]
+    ],
+    "why": "is being + participe passé = présent continu passif : c'est en train de se faire.",
+    "fr": "Le budget de l'éducation est en train d'être taillé en pièces.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> am / is / are <b>being</b> + participe passé</p><p><b>Temps actif correspondant :</b> présent continu</p><p><b>Exemple :</b> <i>The budget is being cut. (actif : The government is cutting the budget.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-6"
    },
@@ -811,6 +1637,31 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "Patients' concerns",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "must",
+      "Modal"
+     ],
+     [
+      "be",
+      "Be (base verbale)"
+     ],
+     [
+      "taken",
+      "Participe passé de take"
+     ],
+     [
+      "seriously",
+      "Adverbe"
+     ]
+    ],
+    "why": "modal + be + participe passé = passif avec un modal. Actif : « Doctors must take patients' concerns seriously. »",
+    "fr": "Les inquiétudes des patients doivent être prises au sérieux.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> modal (must, can, could, may, should…) + <b>be</b> + participe passé</p><p><b>Temps actif correspondant :</b> modal + base verbale</p><p><b>Exemple :</b> <i>Concerns must be taken seriously. (actif : Doctors must take concerns seriously.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-7"
    },
@@ -832,6 +1683,23 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "as cheaper travel passes",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "are",
+      "Be au présent"
+     ],
+     [
+      "digitised",
+      "Participe passé de digitise"
+     ]
+    ],
+    "why": "are + participe passé = présent passif.",
+    "fr": "… à mesure que les abonnements moins chers sont dématérialisés.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> am / is / are + participe passé</p><p><b>Temps actif correspondant :</b> présent simple</p><p><b>Exemple :</b> <i>Cheaper passes are digitised. (actif : Operators digitise cheaper passes.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-8"
    },
@@ -853,6 +1721,31 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "Hundreds of high schools",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "were",
+      "Be au prétérit (pluriel)"
+     ],
+     [
+      "closed",
+      "Participe passé de close"
+     ],
+     [
+      "or barricaded",
+      "Participe passé"
+     ],
+     [
+      "on Friday",
+      "Repère passé"
+     ]
+    ],
+    "why": "were + participe passé = prétérit passif.",
+    "fr": "Des centaines de lycées ont été fermés ou bloqués vendredi.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> was / were + participe passé</p><p><b>Temps actif correspondant :</b> prétérit</p><p><b>Exemple :</b> <i>Schools were closed. (actif : The authorities closed schools.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-9"
    },
@@ -874,6 +1767,27 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "Several schools",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "had already been",
+      "Be au past perfect"
+     ],
+     [
+      "blocked",
+      "Participe passé de block"
+     ],
+     [
+      "by the time police intervened",
+      "Repère passé"
+     ]
+    ],
+    "why": "had been + participe passé = past perfect passif : le blocage était déjà fait avant l'intervention.",
+    "fr": "Plusieurs lycées avaient déjà été bloqués quand la police est intervenue.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> had <b>been</b> + participe passé</p><p><b>Temps actif correspondant :</b> past perfect</p><p><b>Exemple :</b> <i>Schools had been blocked. (actif : Students had blocked schools.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-10"
    },
@@ -895,6 +1809,31 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "Several councils",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "could",
+      "Modal"
+     ],
+     [
+      "be",
+      "Be (base verbale)"
+     ],
+     [
+      "merged",
+      "Participe passé de merge"
+     ],
+     [
+      "under the new proposals",
+      "Complément"
+     ]
+    ],
+    "why": "modal + be + participe passé = passif avec un modal (possibilité).",
+    "fr": "Plusieurs conseils pourraient être fusionnés dans le cadre des nouvelles propositions.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> modal (must, can, could, may, should…) + <b>be</b> + participe passé</p><p><b>Temps actif correspondant :</b> modal + base verbale</p><p><b>Exemple :</b> <i>Concerns must be taken seriously. (actif : Doctors must take concerns seriously.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-11"
    },
@@ -916,6 +1855,27 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "Essential services",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "are still being",
+      "Be au présent continu"
+     ],
+     [
+      "designed",
+      "Participe passé de design"
+     ],
+     [
+      "around the assumption that every child has one",
+      "Complément"
+     ]
+    ],
+    "why": "are being + participe passé = présent continu passif.",
+    "fr": "Les services essentiels continuent d'être conçus en partant du principe que chaque enfant en a un.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> am / is / are <b>being</b> + participe passé</p><p><b>Temps actif correspondant :</b> présent continu</p><p><b>Exemple :</b> <i>The budget is being cut. (actif : The government is cutting the budget.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-12"
    },
@@ -937,6 +1897,27 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "The OECD",
+      "Sujet (fait l'action)"
+     ],
+     [
+      "has",
+      "Auxiliaire have"
+     ],
+     [
+      "published",
+      "Participe passé de publish"
+     ],
+     [
+      "its latest PISA report",
+      "Complément d'objet"
+     ]
+    ],
+    "why": "Pas de be : c'est une phrase active au present perfect. Le sujet (l'OCDE) fait l'action. Passif équivalent : « The PISA report has been published by the OECD. »",
+    "fr": "L'OCDE a publié son dernier rapport PISA.",
+    "rule": "<p><b>Comment repérer une phrase active :</b> le sujet fait lui-même l'action. Pour être au passif, il faut obligatoirement <b>be</b> (à n'importe quel temps) suivi d'un <b>participe passé</b>.</p><p>Attention : <i>have + participe passé</i> (has published) est un present perfect ACTIF, pas un passif. Un prétérit irrégulier (stood, made, spent) n'est pas non plus un passif.</p>",
     "layout": "wrap",
     "id": "t0-2-passive-13"
    },
@@ -958,6 +1939,27 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "The recommendation of Whitehall officials",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "was",
+      "Be au prétérit"
+     ],
+     [
+      "overruled",
+      "Participe passé de overrule"
+     ],
+     [
+      "by Rayner",
+      "Complément d'agent (by)"
+     ]
+    ],
+    "why": "was + participe passé = prétérit passif ; l'auteur de l'action est introduit par by.",
+    "fr": "La recommandation des services de l'État a été écartée par Rayner.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> was / were + participe passé</p><p><b>Temps actif correspondant :</b> prétérit</p><p><b>Exemple :</b> <i>Schools were closed. (actif : The authorities closed schools.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-14"
    },
@@ -979,6 +1981,31 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "More responsibilities",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "have been",
+      "Be au present perfect"
+     ],
+     [
+      "given",
+      "Participe passé de give"
+     ],
+     [
+      "to local authorities",
+      "Complément"
+     ],
+     [
+      "in recent years",
+      "Repère de temps"
+     ]
+    ],
+    "why": "have been + participe passé = present perfect passif.",
+    "fr": "Davantage de responsabilités ont été confiées aux collectivités ces dernières années.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> have / has <b>been</b> + participe passé</p><p><b>Temps actif correspondant :</b> present perfect</p><p><b>Exemple :</b> <i>Students have been arrested. (actif : Police have arrested students.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-15"
    },
@@ -1000,6 +2027,27 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "New measures",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "will be",
+      "Be au futur"
+     ],
+     [
+      "introduced",
+      "Participe passé de introduce"
+     ],
+     [
+      "in the coming years",
+      "Repère futur"
+     ]
+    ],
+    "why": "will be + participe passé = futur passif.",
+    "fr": "De nouvelles mesures seront mises en place dans les années à venir.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> will <b>be</b> + participe passé</p><p><b>Temps actif correspondant :</b> futur</p><p><b>Exemple :</b> <i>The rollout will be completed. (actif : NHS England will complete the rollout.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-16"
    },
@@ -1021,6 +2069,27 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "The system",
+      "Sujet (subit l'action)"
+     ],
+     [
+      "is",
+      "Be au présent"
+     ],
+     [
+      "named",
+      "Participe passé de name"
+     ],
+     [
+      "after Martha Mills",
+      "Complément"
+     ]
+    ],
+    "why": "is + participe passé = présent passif. « To be named after » = porter le nom de.",
+    "fr": "Le dispositif porte le nom de Martha Mills.",
+    "rule": "<p><b>Règle du passif :</b> <b>be</b> conjugué au temps voulu + <b>participe passé</b>. Le sujet subit l'action ; l'auteur, s'il est mentionné, est introduit par <b>by</b>.</p><p><b>Forme ici :</b> am / is / are + participe passé</p><p><b>Temps actif correspondant :</b> présent simple</p><p><b>Exemple :</b> <i>Cheaper passes are digitised. (actif : Operators digitise cheaper passes.)</i></p>",
     "layout": "wrap",
     "id": "t0-2-passive-17"
    },
@@ -1042,6 +2111,27 @@ window.EXERCISES=[
      "Phrase active (pas de passif)"
     ],
     "g": "G3",
+    "dec": [
+     [
+      "Several teachers",
+      "Sujet (fait l'action)"
+     ],
+     [
+      "stood",
+      "Prétérit irrégulier de stand"
+     ],
+     [
+      "by the barricades",
+      "Complément"
+     ],
+     [
+      "in support",
+      "Complément"
+     ]
+    ],
+    "why": "stand → stood (irrégulier). Pas de be + participe passé : phrase active au prétérit.",
+    "fr": "Plusieurs enseignants se tenaient aux côtés des barricades en signe de soutien.",
+    "rule": "<p><b>Comment repérer une phrase active :</b> le sujet fait lui-même l'action. Pour être au passif, il faut obligatoirement <b>be</b> (à n'importe quel temps) suivi d'un <b>participe passé</b>.</p><p>Attention : <i>have + participe passé</i> (has published) est un present perfect ACTIF, pas un passif. Un prétérit irrégulier (stood, made, spent) n'est pas non plus un passif.</p>",
     "layout": "wrap",
     "id": "t0-2-passive-18"
    }
@@ -4892,3 +5982,4 @@ window.FICHES={
   "html": "<p class=\"r\"><b>Noms</b> : -ure (failure), -ment (involvement), -ance / -ence (performance, prevalence, dependence), -ion (disruption, distraction), -ity (ability, accountability), -ness (effectiveness), -cy (dependency).</p><p class=\"r\"><b>Adjectifs</b> : -ive (effective), -al (critical, economic), -ate (proportionate), -able (manageable).</p><p class=\"r\"><b>Préfixes négatifs</b> : un- (unequal, unmanageable), dis- (dissatisfaction), in- / im- / ir-.</p><p class=\"r\">Méthode : regarde la place du blanc. Après a / the / un adjectif possessif (students') → un nom. Devant un nom → un adjectif. Après to → un verbe.</p>"
  }
 };
+window.VERBS=[["be", "was/were", "been", "être"], ["bear", "bore", "borne/born", "porter, supporter"], ["beat", "beat", "beaten", "battre"], ["become", "became", "become", "devenir"], ["begin", "began", "begun", "commencer"], ["bite", "bit", "bitten", "mordre"], ["blow", "blew", "blown", "souffler"], ["break", "broke", "broken", "casser"], ["bring", "brought", "brought", "apporter"], ["build", "built", "built", "construire"], ["burn", "burnt/burned", "burnt/burned", "brûler"], ["buy", "bought", "bought", "acheter"], ["catch", "caught", "caught", "attraper"], ["choose", "chose", "chosen", "choisir"], ["come", "came", "come", "venir"], ["cost", "cost", "cost", "coûter"], ["cut", "cut", "cut", "couper"], ["deal", "dealt", "dealt", "traiter, distribuer"], ["do", "did", "done", "faire"], ["draw", "drew", "drawn", "dessiner, tirer"], ["dream", "dreamt/dreamed", "dreamt/dreamed", "rêver"], ["drink", "drank", "drunk", "boire"], ["drive", "drove", "driven", "conduire"], ["eat", "ate", "eaten", "manger"], ["fall", "fell", "fallen", "tomber"], ["feed", "fed", "fed", "nourrir"], ["feel", "felt", "felt", "ressentir"], ["fight", "fought", "fought", "se battre"], ["find", "found", "found", "trouver"], ["fly", "flew", "flown", "voler (en l'air)"], ["forbid", "forbade", "forbidden", "interdire"], ["forget", "forgot", "forgotten", "oublier"], ["forgive", "forgave", "forgiven", "pardonner"], ["freeze", "froze", "frozen", "geler"], ["get", "got", "got/gotten", "obtenir"], ["give", "gave", "given", "donner"], ["go", "went", "gone", "aller"], ["grow", "grew", "grown", "grandir, cultiver"], ["hang", "hung", "hung", "accrocher"], ["have", "had", "had", "avoir"], ["hear", "heard", "heard", "entendre"], ["hide", "hid", "hidden", "cacher"], ["hit", "hit", "hit", "frapper"], ["hold", "held", "held", "tenir"], ["hurt", "hurt", "hurt", "blesser"], ["keep", "kept", "kept", "garder"], ["know", "knew", "known", "savoir, connaître"], ["lay", "laid", "laid", "poser"], ["lead", "led", "led", "mener"], ["learn", "learnt/learned", "learnt/learned", "apprendre"], ["leave", "left", "left", "partir, laisser"], ["lend", "lent", "lent", "prêter"], ["let", "let", "let", "laisser, permettre"], ["lie", "lay", "lain", "être allongé"], ["lose", "lost", "lost", "perdre"], ["make", "made", "made", "fabriquer, faire"], ["mean", "meant", "meant", "signifier"], ["meet", "met", "met", "rencontrer"], ["overcome", "overcame", "overcome", "surmonter"], ["overtake", "overtook", "overtaken", "dépasser"], ["pay", "paid", "paid", "payer"], ["put", "put", "put", "mettre"], ["read", "read", "read", "lire"], ["ride", "rode", "ridden", "monter (à vélo, à cheval)"], ["ring", "rang", "rung", "sonner"], ["rise", "rose", "risen", "s'élever, augmenter"], ["run", "ran", "run", "courir, diriger"], ["say", "said", "said", "dire"], ["see", "saw", "seen", "voir"], ["seek", "sought", "sought", "chercher"], ["sell", "sold", "sold", "vendre"], ["send", "sent", "sent", "envoyer"], ["set", "set", "set", "fixer, placer"], ["shake", "shook", "shaken", "secouer"], ["shine", "shone", "shone", "briller"], ["shoot", "shot", "shot", "tirer (arme)"], ["show", "showed", "shown/showed", "montrer"], ["shut", "shut", "shut", "fermer"], ["sing", "sang", "sung", "chanter"], ["sink", "sank", "sunk", "couler"], ["sit", "sat", "sat", "être assis"], ["sleep", "slept", "slept", "dormir"], ["speak", "spoke", "spoken", "parler"], ["spend", "spent", "spent", "dépenser, passer (du temps)"], ["spread", "spread", "spread", "répandre, s'étendre"], ["stand", "stood", "stood", "être debout"], ["steal", "stole", "stolen", "voler (dérober)"], ["stick", "stuck", "stuck", "coller"], ["strike", "struck", "struck", "frapper, faire grève"], ["swim", "swam", "swum", "nager"], ["take", "took", "taken", "prendre"], ["teach", "taught", "taught", "enseigner"], ["tear", "tore", "torn", "déchirer"], ["tell", "told", "told", "raconter, dire"], ["think", "thought", "thought", "penser"], ["throw", "threw", "thrown", "lancer"], ["understand", "understood", "understood", "comprendre"], ["undertake", "undertook", "undertaken", "entreprendre"], ["wake", "woke", "woken", "se réveiller"], ["wear", "wore", "worn", "porter (un vêtement)"], ["win", "won", "won", "gagner"], ["withdraw", "withdrew", "withdrawn", "retirer"], ["write", "wrote", "written", "écrire"]];
