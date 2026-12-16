@@ -22,7 +22,9 @@ progress{width:100%;height:5px;appearance:none;border:0;background:var(--rule)}p
 .o:hover{border-color:var(--ink)}.l{font-weight:700;text-align:center;border:2px solid transparent;border-radius:3px}
 .o.good,.o.ok{background:light-dark(#c9f2d9,#14532d);border:2px solid light-dark(#0a7a3b,#4ade80);color:light-dark(#052e16,#fff);font-weight:600}.good .l,.ok .l{background:light-dark(#0a7a3b,#4ade80);border-color:transparent;color:light-dark(#fff,#052e16)}.o.good::after,.o.ok::after{content:"✓ Bonne réponse";margin-left:auto;padding-left:10px;font-size:13px;white-space:nowrap;color:light-dark(#0a7a3b,#86efac)}
 .o.ko{background:light-dark(#fbd0d0,#7f1d1d);border:2px solid light-dark(#c01616,#f87171);color:light-dark(#450a0a,#fff);font-weight:600}.ko .l{background:light-dark(#c01616,#f87171);border-color:transparent;color:light-dark(#fff,#450a0a)}.o.ko::after{content:"✗ Faux";margin-left:auto;padding-left:10px;font-size:13px;white-space:nowrap;color:light-dark(#c01616,#fca5a5)}
-.a{white-space:pre-line;border-left:3px solid var(--blue);padding-left:12px;margin-bottom:0}
+.a{white-space:pre-line;border-left:4px solid var(--blue);padding-left:14px;margin-bottom:0;font-size:19px;line-height:1.55}
+.o.sel{border:2px solid var(--blue);background:light-dark(#dbe7ff,#1e3a6e)}.o.sel .l{background:var(--blue);color:#fff;border-color:transparent}
+.val{display:block;width:100%;margin:6px 0 14px;padding:13px;font-size:17px;font-weight:700;background:var(--ink);color:var(--paper);border:0;border-radius:6px;cursor:pointer}.val:disabled{opacity:.35;cursor:not-allowed}
 nav{display:flex;justify-content:space-between;gap:10px}.tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 #sub{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}#sub button{background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:7px 13px;font-size:14px;cursor:pointer}#sub button[aria-selected=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 iframe{flex:1;width:100%;border:0;height:calc(100dvh - 52px)}
@@ -44,14 +46,15 @@ let S={pos:{},seed:{},ans:{},tabs:{}};try{Object.assign(S,JSON.parse(localStorag
 const save=()=>{S.tab=tab;if(tab!=='ira')S.tabs[tab]=[md.value,m.value,t.value,y.value];try{localStorage.setItem('rev1',JSON.stringify(S))}catch(e){}};
 const fill=(e,l)=>e.replaceChildren(...l.map(x=>new Option(x,x)));
 const el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e};
-const key=()=>[m.value,t.value,y.value].join('|'),pk=()=>md.value+'|'+key();let L=[],i=0;
+const key=()=>[m.value,t.value,y.value].join('|'),pk=()=>md.value+'|'+key();let L=[],i=0;const PEND={};
 function load(){const X=getX(),sd=S.seed[key()];L=(t.value===ALL?Object.values(X).flat():X[t.value]).filter(x=>y.value==='Tout'||x.t===y.value);if(sd)L=[...L].sort((a,b)=>hash(sd+':'+a.id)-hash(sd+':'+b.id));i=Math.max(0,L.findIndex(x=>x.id===S.pos[pk()]));render()}
 function render(){q.replaceChildren();const x=L[i];if(!x){$('s').textContent='Aucune question dans cette sélection';$('pr').value=0;$('prev').disabled=$('next').disabled=true;return}
 S.pos[pk()]=x.id;save();const learn=md.value==='Apprentissage',done=L.filter(z=>S.ans[z.id]!==undefined),qc=done.filter(z=>z.o&&z.g>=0),ok=qc.filter(z=>S.ans[z.id]===z.g).length;
 $('s').textContent=`Question ${i+1} / ${L.length}`+(learn?'':` - ${done.length} répondues - score QCM : ${ok} / ${qc.length}`);$('pr').max=L.length;$('pr').value=i+1;$('prev').disabled=!i;$('next').disabled=i>=L.length-1;
 const c=el('div','','card');if(m.value==='*'){const g=el('p',x.s.replace(/^L3 - /,''));g.style.cssText='margin:0 0 8px;font-size:13px;opacity:.65';c.append(g)}c.append(el('p',x.q.replace(/^\d+\.\s+/,''),'qt'));
 if(x.o){const fixed=/^Réponse\s*:/.test(x.e),order=x.o.map((o,k)=>[o,k]);if(!fixed)order.sort((a,b)=>hash(x.id+a[0])-hash(x.id+b[0]));const given=S.ans[x.id],show=learn||given!==undefined;
-for(const [n,[o,k]] of order.entries()){const b=el('button','','o');b.append(el('span','ABCDEFGH'[n],'l'),el('span',o));if(show&&k===x.g)b.classList.add(learn?'good':'ok');if(!learn&&given===k&&k!==x.g&&x.g>=0)b.classList.add('ko');b.onclick=()=>{if(learn||S.ans[x.id]!==undefined)return;S.ans[x.id]=k;render()};c.append(b)}
+for(const [n,[o,k]] of order.entries()){const b=el('button','','o');b.append(el('span','ABCDEFGH'[n],'l'),el('span',o));if(show&&k===x.g)b.classList.add(learn?'good':'ok');if(!learn&&given===k&&k!==x.g&&x.g>=0)b.classList.add('ko');if(!learn&&given===undefined&&PEND[x.id]===k)b.classList.add('sel');b.onclick=()=>{if(learn||S.ans[x.id]!==undefined)return;PEND[x.id]=k;render()};c.append(b)}
+if(!learn&&given===undefined){const v=el('button','Valider','val');v.disabled=PEND[x.id]===undefined;v.onclick=()=>{S.ans[x.id]=PEND[x.id];render()};c.append(v)}
 if(show)c.append(el('p',x.g<0?'Corrigé non communiqué par la plateforme pour cette question.':(learn?'Bonne réponse : '+x.o[x.g]+'\n':'')+x.e,'a'))}
 else{const a=el('p',[x.a,x.e].filter(Boolean).join('\n'),'a');if(learn){c.append(a)}else{if(x.t!=='QCM'){const ta=el('textarea');ta.rows=5;ta.style.cssText='width:100%;box-sizing:border-box;font:inherit';ta.setAttribute('aria-label','Votre réponse');S.txt=S.txt||{};ta.value=S.txt[x.id]||'';ta.oninput=()=>{S.txt[x.id]=ta.value;save()};c.append(ta)}const b=el('button','Voir le corrigé');a.hidden=S.ans[x.id]===undefined;b.onclick=()=>{a.hidden=!a.hidden;S.ans[x.id]=1;save()};c.append(b,a)}}
 q.append(c)}
