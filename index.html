@@ -20,8 +20,8 @@ progress{width:100%;height:5px;appearance:none;border:0;background:var(--rule)}p
 .qt{font:400 20px/1.5 Georgia,serif;margin-top:0;white-space:pre-line}
 .o{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;width:100%;text-align:left;background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:11px 12px;margin:0 0 8px;cursor:pointer;white-space:pre-line}
 .o:hover{border-color:var(--ink)}.l{font-weight:700;text-align:center;border:2px solid transparent;border-radius:3px}
-.o.good,.o.ok{border-color:var(--ok)}.good .l,.ok .l{border-color:var(--ok);color:var(--ok)}
-.o.ko{border-color:var(--red)}.ko .l{border-color:var(--red);color:var(--red)}
+.o.good,.o.ok{background:light-dark(#c9f2d9,#14532d);border:2px solid light-dark(#0a7a3b,#4ade80);color:light-dark(#052e16,#fff);font-weight:600}.good .l,.ok .l{background:light-dark(#0a7a3b,#4ade80);border-color:transparent;color:light-dark(#fff,#052e16)}.o.good::after,.o.ok::after{content:"✓ Bonne réponse";margin-left:auto;padding-left:10px;font-size:13px;white-space:nowrap;color:light-dark(#0a7a3b,#86efac)}
+.o.ko{background:light-dark(#fbd0d0,#7f1d1d);border:2px solid light-dark(#c01616,#f87171);color:light-dark(#450a0a,#fff);font-weight:600}.ko .l{background:light-dark(#c01616,#f87171);border-color:transparent;color:light-dark(#fff,#450a0a)}.o.ko::after{content:"✗ Faux";margin-left:auto;padding-left:10px;font-size:13px;white-space:nowrap;color:light-dark(#c01616,#fca5a5)}
 .a{white-space:pre-line;border-left:3px solid var(--blue);padding-left:12px;margin-bottom:0}
 nav{display:flex;justify-content:space-between;gap:10px}.tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 #sub{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}#sub button{background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:7px 13px;font-size:14px;cursor:pointer}#sub button[aria-selected=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
